@@ -54,12 +54,21 @@ def main():
     reg, ev = source_registry()
     (ROOT / "appendix" / "منابع.md").write_text(reg, encoding="utf8")
 
-    title = ("# طراحی الگوی توسعه صنعتی پساجنگ\n\n## گزارش فاز نخست: طراحی مدل و تعیین نیاز داده\n\n"
-             "**Designing a Post-War Industrial Development Model — Phase 1 Report**\n\n"
+    title = ("# طراحی الگوی توسعه صنعتی ایران در دوران پساجنگ\n\n"
+             "## فاز اول: مبانی نظری، چارچوب تحلیلی، گونه‌شناسی شوک‌ها و طراحی نظام شواهد و حکمرانی داده\n\n"
+             "پروژه: طراحی الگوی توسعه صنعتی پساجنگ — **Designing a Post-War Industrial Development Model, Phase 1**\n\n"
              "اندیشکدهٔ پیشرفت صنعتی و اقتصاد تاب‌آور — در همکاری با پژوهشکدهٔ سیاستگذاری دانشگاه صنعتی شریف\n\n"
-             "نسخهٔ پیش‌نویس برای بازبینی؛ دسامبر ۲۰۲۶ (آذر–دی ۱۴۰۵). داده‌ها تا ۱۸ دسامبر ۲۰۲۶. بازبینی انجام‌شده «درون‌پروژه‌ای و توسط هوش مصنوعی» است و داوری همتا یا بررسی بیرونی نیست (پیوست ث و خ).\n\n"
-             "> یادداشت وضعیت: این نسخه پیش‌نویس بازبینی است. امتیازهای ماتریس «قضاوت ساختاریافتهٔ تحلیلگر» هستند و فروض سناریوها پیش‌بینی نیستند؛ خلأهای داده در پیوست ب ثبت شده است.\n\n---\n\n")
-    body = [Path(ROOT / "executive-summary.md").read_text(encoding="utf8")]
+             "نسخهٔ پیش‌نویس برای بازبینی؛ دسامبر ۲۰۲۶ (آذر–دی ۱۴۰۵). داده‌ها تا ۱۸ دسامبر ۲۰۲۶. بازبینی انجام‌شده «درون‌پروژه‌ای و توسط هوش مصنوعی» است و داوری همتا یا بررسی بیرونی نیست (جلد سوم، پیوست‌های ث و خ؛ پیوست ۱۷ جلد دوم).\n\n"
+             "> یادداشت وضعیت: این نسخه پیش‌نویس بازبینی است. امتیازهای ماتریس «قضاوت ساختاریافتهٔ تحلیلگر» هستند و فروض سناریوها پیش‌بینی نیستند؛ خلأهای داده در جلد سوم، پیوست ب ثبت شده است.\n\n"
+             "> ساختار: جلد اول (مبانی و چارچوب؛ خروجی رسمی شمارهٔ ۲)، جلد دوم (راهبرد شواهد و حکمرانی داده؛ خروجی رسمی شمارهٔ ۱) و هفده پیوست و فرم. جلد سوم نمونهٔ آزمایشی مدل بر داده‌های باز است و تعهد فاز اول نیست.\n\n---\n\n")
+    def rd(pattern):
+        return [Path(f).read_text(encoding="utf8") for f in sorted(glob.glob(str(ROOT / pattern)))]
+    body = rd("volume1/*.md")
+    body += rd("volume2/*.md")
+    body += ["# پیوست‌ها و فرم‌ها (جلد دوم)\n"]
+    body += rd("forms/*.md")
+    body += ["# جلد سوم — نمونهٔ آزمایشی مدل بر داده‌های باز\n\nاین جلد پیش از ساختار دوجلدی و بر داده‌های باز ساخته شده و غیرالزام‌آور است. اعداد آن آزمایشی‌اند و ارجاع «فصل N» در درون این جلد به فصل‌های همین جلد اشاره دارد؛ جلدهای اول و دوم به آن‌ها به صورت «[جلد سوم، فصل N]» ارجاع می‌دهند.\n"]
+    body.append(Path(ROOT / "executive-summary.md").read_text(encoding="utf8"))
     chapters = sorted(glob.glob(str(ROOT / "chapters" / "*.md")))
     for f in chapters:
         body.append(Path(f).read_text(encoding="utf8"))
@@ -67,7 +76,7 @@ def main():
     body.extend(ap[k] for k in sorted(ap, key=lambda n: (ORDER.get(n[0], 9), n)))
     body.append(reg)
     full = "\n\n---\n\n".join(body).replace("../figures/", "figures/")
-    # table of contents from level-1 and level-2 headings
+    # table of contents: volume headings, chapter headings, section headings
     toc = ["## فهرست مطالب\n"]
     in_code = False
     for line in full.splitlines():
@@ -76,9 +85,10 @@ def main():
         if in_code:
             continue
         if line.startswith("# ") and not line.startswith("# طراحی الگوی"):
-            toc.append("- **" + line[2:].strip() + "**")
-        elif line.startswith("## ") and (line[3:4] in "۰۱۲۳۴۵۶۷۸۹" or True):
-            toc.append("    - " + line[3:].strip())
+            h = line[2:].strip()
+            toc.append(("- **" + h + "**") if h.startswith(("جلد", "پیوست‌ها")) else ("    - " + h))
+        elif line.startswith("## ") and not line.startswith("## فاز اول") and not line.startswith("## فهرست"):
+            toc.append("        - " + line[3:].strip())
     out = title + "\n".join(toc) + "\n\n---\n\n" + full + "\n"
     (ROOT / "report.md").write_text(out, encoding="utf8")
     words = len(out.split())

@@ -40,15 +40,38 @@ for m in re.findall(r"\]\((figures/[^)]+)\)", rep):
     if not (ROOT / m).exists():
         fails.append(f"missing figure: {m}")
 
-# size
+# size: volumes I+II+forms are the contractual part (target 140-190 pages @330 words/page)
+main_words = sum(len(Path(f).read_text(encoding="utf8").split())
+                 for d in ("volume1", "volume2", "forms") for f in glob.glob(str(ROOT / d / "*.md")))
+pages_main = main_words / 330
 body = rep.split("# پیوست — ثبت منابع")[0]
 words_body = len(body.split())
 words_all = len(rep.split())
 pages_body = words_body / 330
-if pages_body < 70:
-    warns.append(f"body only ~{pages_body:.0f} pages at 330 words/page (target 70-120)")
-if pages_body > 120:
-    warns.append(f"body ~{pages_body:.0f} pages exceeds 120")
+if pages_main < 140 or pages_main > 190:
+    warns.append(f"volumes I+II+forms ~{pages_main:.0f} pages at 330 words/page (target 140-190)")
+
+# paragraph-length rule (150-300 words) is a hard gate for the contractual part
+import subprocess
+def lint_count(paths):
+    out = subprocess.run([sys.executable, "-I", str(ROOT / "code" / "paragraph_tools.py"), "lint", *paths],
+                         capture_output=True, text=True).stdout
+    return sum(int(m) for m in re.findall(r"violations: (\d+)", out))
+main_files = [f for d in ("volume1", "volume2", "forms") for f in sorted(glob.glob(str(ROOT / d / "*.md")))]
+n_viol = lint_count(main_files)
+if n_viol:
+    fails.append(f"paragraph-length violations in volumes I/II/forms: {n_viol}")
+legacy = [f for d in ("chapters", "appendix") for f in sorted(glob.glob(str(ROOT / d / "*.md")))] + [str(ROOT / "executive-summary.md")]
+n_legacy = lint_count(legacy)
+if n_legacy:
+    warns.append(f"volume III (pilot) still has {n_legacy} paragraphs outside 150-300 words")
+
+# editorial scan: no production-process leakage anywhere in the shipped text
+scan = subprocess.run([sys.executable, "-I", str(ROOT / "code" / "editorial_scan.py"), *[str(ROOT / x) for x in ("volume1", "volume2", "forms", "chapters", "appendix", "executive-summary.md")]],
+                      capture_output=True, text=True)
+leaks = [l for l in scan.stdout.splitlines() if l.startswith("LEAK")]
+if leaks:
+    fails.append(f"prompt/process leakage patterns: {leaks[:3]}")
 
 
 # ---- benchmark checks (B-xx references, catalogue size, criteria tally) ----
@@ -64,7 +87,7 @@ if len(bids) != len(bench):
     fails.append("duplicate benchmark ids")
 body_text = rep.split("# پیوست — ثبت منابع")[0]
 # the catalogue appendix lists every id itself; check references in chapters only
-chapters_text = "\n".join(Path(f).read_text(encoding="utf8") for f in sorted(glob.glob(str(ROOT / "chapters" / "*.md"))))
+chapters_text = "\n".join(Path(f).read_text(encoding="utf8") for d in ("chapters", "volume1", "volume2", "forms") for f in sorted(glob.glob(str(ROOT / d / "*.md"))))
 bad_b = check_b_refs(chapters_text, bids)
 if bad_b:
     fails.append(f"benchmark references without catalogue entry: {bad_b}")
