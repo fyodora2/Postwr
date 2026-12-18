@@ -1,0 +1,9 @@
+# B Nazanin and other proprietary fonts must never be committed (licence unclear for redistribution)
+*.ttf
+*.otf
+*.woff
+*.woff2
+!code/fonts/Vazirmatn-*.ttf
+!dist/fonts/Vazirmatn-*.ttf
+__pycache__/
+*.pyc

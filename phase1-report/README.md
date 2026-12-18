@@ -1,5 +1,33 @@
 # گزارش فاز نخست — طراحی الگوی توسعه صنعتی ایران در دوران پساجنگ
 
+## نسخهٔ بازنویسی‌شده (گزارش سیاستی، ۹۰ صفحه)
+
+| مسیر | محتوا |
+|---|---|
+| `dist/Phase1_PostWar_Industrial_Policy_Report.docx` و `.pdf` | گزارش بازنویسی‌شده؛ ارجاع APA، ارقام فارسی، B Nazanin |
+| `report/src/*.md` | متن مبدأ (Markdown) به‌تفکیک فصل و پیوست |
+| `report/figures/` | ۲۳ شکل (۱۳ طرح مفهومی، ۱۰ نمودار داده) |
+| `references/` | `references.csv` (۸۷ منبع)، `card_ref.csv` (نگاشت کارت شواهد به منبع)، `make_refs.py` (مولد) |
+| `code/v2/` | ساخت (`build.py`، `docx_post2.py`، `lo_finalize2.py`)، شکل‌ها (`figs_*.py`)، دروازه‌ها (`gates.py`، `lint2.py`) و آزمون خطای کاشته‌شده (`test_gates.py`) |
+| `docs/editorial_checklist.md` | ۱۰۴ مورد ویرایشی با وضعیت صادقانهٔ هر مورد |
+
+ساخت از صفر (نیازمند pandoc، LibreOffice، python-docx، matplotlib و فونت B Nazanin نصب‌شده روی سامانه):
+
+```
+python3 -I code/v2/build.py
+python3 -I code/v2/lo_finalize2.py
+python3 -I code/v2/build.py --pass2      # پر کردن شمارهٔ صفحه در فهرست‌ها
+python3 -I code/v2/lo_finalize2.py       # تکرار تا ثبات تعداد صفحه
+python3 -I code/v2/lint2.py && python3 -I code/v2/gates.py && python3 -I code/v2/test_gates.py
+```
+
+فونت B Nazanin در مخزن نیست، چون مجوز بازنشر آن روشن نیست (`.gitignore` پسوندهای فونت را رد می‌کند). فونت در PDF جاسازی شده است؛ برای ساخت یا ویرایش DOCX باید روی سامانه نصب باشد. فهرست محدودیت‌ها در `docs/editorial_checklist.md` آمده است. پوشه‌های `volume1`، `volume2`، `chapters`، `forms` و `appendix` و `report.md` نسخهٔ سه‌جلدی پیشین‌اند و برای ردیابی نگه داشته شده‌اند؛ داده، شواهد و کد تحلیل مشترک‌اند.
+
+---
+
+## نسخهٔ سه‌جلدی پیشین
+
+
 Phase-1 report of the project *Designing a Post-War Industrial Development Model* (طراحی الگوی توسعه صنعتی پساجنگ).
 Status: **review draft**, data as of 18 December 2026. Format: Markdown (DOCX/PDF conversion after content approval).
 
