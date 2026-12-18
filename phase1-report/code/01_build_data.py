@@ -47,9 +47,9 @@ pd.DataFrame([
 
 # ECI ranks (S-089, S-090)
 pd.DataFrame([
- dict(country="China",atlas_rank_2024=10,atlas_eci=1.26,oec_rank=24,oec_eci=1.06),
- dict(country="Spain",atlas_rank_2024=31,atlas_eci=0.81,oec_rank=None,oec_eci=None),
- dict(country="Russia",atlas_rank_2024=67,atlas_eci=0.25,oec_rank=None,oec_eci=None),
+ dict(country="China",atlas_rank_2024=10,atlas_eci=1.27,oec_rank=24,oec_eci=1.06),
+ dict(country="Spain",atlas_rank_2024=32,atlas_eci=0.81,oec_rank=None,oec_eci=None),
+ dict(country="Russia",atlas_rank_2024=67,atlas_eci=0.24,oec_rank=None,oec_eci=None),
  dict(country="Iran",atlas_rank_2024=87,atlas_eci=-0.07,oec_rank=61,oec_eci=-0.01),
- dict(country="Oman",atlas_rank_2024=100,atlas_eci=-0.54,oec_rank=None,oec_eci=None)]).to_csv(D/"eci_ranks.csv",index=False)
+ dict(country="Oman",atlas_rank_2024=100,atlas_eci=-0.55,oec_rank=None,oec_eci=None)]).to_csv(D/"eci_ranks.csv",index=False)
 print("data built")

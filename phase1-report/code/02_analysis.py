@@ -15,6 +15,12 @@ for s,g in fl.groupby("series"):
                      china_share=float(p.loc[p.partner=="China","share"].sum())))
 conc = pd.DataFrame(conc); conc.to_csv(D/"concentration.csv",index=False); out["concentration"]=conc.round(3).to_dict("records")
 
+# ---------- 1b. illustrative effective China share (direct + theta x UAE-route share); theta is an UNKNOWN (data gap), so we show a range ----------
+eff=[]
+for theta in (0.0,0.2,0.35,0.5):
+    eff.append(dict(basis="IRICA_SY1403",theta_china_origin_in_UAE_route=theta,direct_china_share_pct=26.7,uae_share_pct=30.4,effective_china_share_pct=26.7+theta*30.4))
+pd.DataFrame(eff).to_csv(D/"effective_china_share.csv",index=False)
+
 # ---------- 2. complementarity (Michaely) and similarity (Finger-Kreinin) ----------
 pe = pd.read_csv(D/"partner_exports_chapter.csv"); ib = pd.read_csv(D/"iran_baskets_chapter.csv")
 set_ = ib.hs.astype(str).str.zfill(2).tolist(); ib["hs"]=ib.hs.astype(str).str.zfill(2); pe["hs"]=pe.hs.astype(str).str.zfill(2)
