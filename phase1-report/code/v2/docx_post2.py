@@ -181,6 +181,7 @@ def build_styles(doc):
     fmt(doc, "KeyEnd", 4, after=12, line=1.0, shade="E6ECF4", border={"bottom": (4, "1B2A41"), "left": (4, "E6ECF4"), "right": (4, "E6ECF4")})
     fmt(doc, "RefFa", 11.5, jc=JC["right"], after=5, line=1.12, left=1.0, hanging=1.0)
     fmt(doc, "RefLatin", 10.5, jc=JC["left"], after=5, line=1.1, left=1.0, hanging=1.0, ltr=True)
+    fmt(doc, "Footnote Text", 10, jc=JC["both"], after=2, line=1.1, color=RGBColor(0, 0, 0))
     fmt(doc, "FormHead", 12.5, True, color=INK, jc=JC["right"], before=8, after=4, keep_next=True)
 
 
@@ -279,6 +280,28 @@ def _runfonts(p):
             _add(rpr, "w:rtl")
 
 
+def style_footnotes(doc):
+    """pandoc writes the footnotes into a separate part; give every paragraph and run RTL direction and the font."""
+    from lxml import etree
+    for part in doc.part.package.iter_parts():
+        if str(part.partname).endswith("/footnotes.xml"):
+            root = etree.fromstring(part.blob)
+            for p in root.iter(qn("w:p")):
+                ppr = p.find(qn("w:pPr"))
+                if ppr is None:
+                    ppr = OxmlElement("w:pPr"); p.insert(0, ppr)
+                if ppr.find(qn("w:bidi")) is None:
+                    ppr.insert(1 if ppr.find(qn("w:pStyle")) is not None else 0, OxmlElement("w:bidi"))
+            for r in root.iter(qn("w:r")):
+                rpr = r.find(qn("w:rPr"))
+                if rpr is None:
+                    rpr = OxmlElement("w:rPr"); r.insert(0, rpr)
+                set_fonts(rpr)
+                if rpr.find(qn("w:rtl")) is None:
+                    _add(rpr, "w:rtl")
+            part._blob = etree.tostring(root, xml_declaration=True, encoding="UTF-8", standalone=True)
+
+
 def postprocess(src, dst, header_text, title):
     doc = Document(str(src))
     build_styles(doc)
@@ -296,6 +319,7 @@ def postprocess(src, dst, header_text, title):
             shape.width, shape.height = int(shape.width * ratio), int(shape.height * ratio)
     for tbl in doc.tables:
         table_style(tbl)
+    style_footnotes(doc)
     doc.core_properties.title = title
     doc.core_properties.language = "fa-IR"
     doc.core_properties.author = ""

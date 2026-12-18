@@ -3,7 +3,7 @@ Run: python3 -I code/v2/test_gates.py   (exit code 1 if any control does not beh
 import re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import gates
+import gates, fa_lint
 
 src = gates.read_src()
 built = (gates.ROOT / "report" / "_built.md").read_text(encoding="utf8")
@@ -43,4 +43,14 @@ for label, bad in (("contrastive negation", "این نتیجه تصادفی نی
 s = dict(src); s["22_ch3.md"] = s["22_ch3.md"] + "\n\nپاراگرافی کوتاه که باید رد شود.\n"
 expect("fault G4: short paragraph", gates.paragraph_errors(s), True)
 expect("fault G4: glyph missing in font", gates.glyph_errors(built + "\nتست ≥ حرف"), True)
+# G5 persian prose
+expect("clean G5", [e for v in fa_lint.run(src).values() for e in v], False)
+for label, bad, fn in (("first person verb", "در این بخش دادهٔ بازار را بررسی کردیم و نتیجه گرفتیم.", fa_lint.p1_person),
+                       ("first person 'ما'", "ما این شاخص را برگزیدیم.", fa_lint.p1_person),
+                       ("second person verb", "جدول را ببینید و توجه کنید.", fa_lint.p2_second),
+                       ("filler", "لازم به ذکر است که این شاخص مهم است.", fa_lint.p3_filler),
+                       ("Latin in prose", "شاخص HHI تمرکز را نشان می‌دهد.", fa_lint.p4_latin)):
+    expect(f"fault G5: {label}", fn(bad), True)
+expect("control G5: Latin inside footnote is allowed", fa_lint.p4_latin("شاخص تمرکز^[Herfindahl-Hirschman Index (HHI)] نشان می‌دهد."), False)
+expect("control G5: third-person verb is not flagged", fa_lint.p2_second("او می‌آید و می‌گوید و می‌شود."), False)
 sys.exit(0 if ok else 1)

@@ -91,8 +91,8 @@ def d05_complementarity():
     fig, ax = plt.subplots(figsize=(W, 2.9))
     x = np.arange(4); w = 0.36
     a = [df.loc[k, "michaely_tdm"] * 100 for k in order]; b = [df.loc[k, "michaely_baci_top10"] * 100 for k in order]
-    ax.bar(x - w / 2, a, w, color=NAVY, label="بردار واردات ۲۵ فصل کالایی (TDM)")
-    ax.bar(x + w / 2, b, w, color=SKY, label="ده فصل نخست واردات (BACI)")
+    ax.bar(x - w / 2, a, w, color=NAVY, label="سبد واردات ۲۵ فصل کالایی (مانیتور داده‌های تجاری)")
+    ax.bar(x + w / 2, b, w, color=SKY, label="ده فصل نخست واردات (پایگاه بین‌المللی)")
     for i in range(4):
         ax.text(x[i] - w / 2, a[i] + 1.2, fa(a[i], 1), ha="center", fontsize=9.8); ax.text(x[i] + w / 2, b[i] + 1.2, fa(b[i], 1), ha="center", fontsize=9.8)
     ax.set_xticks(x); ax.set_xticklabels([FA_NAME[k] for k in order], fontsize=11); ax.set_ylim(0, 82)

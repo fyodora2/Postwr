@@ -20,15 +20,34 @@ ROOT = HERE.parent.parent
 SRC = ROOT / "report" / "src"
 FIGS = ROOT / "report" / "figures"
 DIST = ROOT / "dist"
-NAME = "Phase1_PostWar_Industrial_Policy_Report"
 TITLE = "طراحی الگوی توسعه صنعتی ایران در دوران پساجنگ"
-HEADER = "طراحی الگوی توسعه صنعتی ایران در دوران پساجنگ  |  گزارش فاز نخست"
+# two volumes: the report itself and the annexes (separate DOCX/PDF, own numbering, own reference list)
+VOLUMES = {
+    "main": {"name": "Phase1_PostWar_Industrial_Policy_Report",
+             "header": "طراحی الگوی توسعه صنعتی ایران در دوران پساجنگ  |  گزارش فاز نخست",
+             "files": lambda n: re.match(r"(00|10|11|2\d|90)_", n) is not None},
+    "annex": {"name": "Phase1_PostWar_Industrial_Policy_Annexes",
+              "header": "طراحی الگوی توسعه صنعتی ایران در دوران پساجنگ  |  پیوست‌های گزارش فاز نخست",
+              "files": lambda n: re.match(r"(80|9[1-9])_", n) is not None},
+}
+VOL = "main"
+NAME = VOLUMES[VOL]["name"]
+HEADER = VOLUMES[VOL]["header"]
+
+
+def set_volume(v):
+    global VOL, NAME, HEADER
+    VOL = v; NAME = VOLUMES[v]["name"]; HEADER = VOLUMES[v]["header"]
+
+
+def vtag(stem):
+    return stem if VOL == "main" else f"{stem}_{VOL}"
 
 ALIAS = {"states": "f02_states", "logic": "f01_logic", "iran8994": "d10_iran8994", "theory": "f03_theory", "model": "f04_model",
          "funnel": "f05_funnel", "shocks": "f06_shocks", "partners": "f07_partners", "regulation": "f08_regulation",
          "hhi": "d04_hhi", "origins": "d02_origins", "effective": "d03_effective", "comp": "d05_complementarity",
          "eci": "d06_eci", "mcdm": "d07_mcdm", "scen": "d08_scenarios", "sens": "d09_sensitivity", "evidence": "f09_evidence",
-         "field": "f10_field", "governance": "f11_governance", "gantt": "f12_gantt", "risk": "f13_risk", "basket": "d01_basket"}
+         "field": "f10_field", "governance": "f11_governance", "gantt": "f12_gantt", "risk": "f13_risk", "basket": "d01_basket", "calcmap": "f14_analysis_map", "worked": "d11_worked", "yield": "f15_framework_yield"}
 FA = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
 ORD_NAMES = ["الف", "ب", "ج", "د", "ه", "و"]
 
@@ -321,10 +340,10 @@ def toc_block(reg, pages):
 def build(pass2=False):
     C = Cites()
     pages = None
-    pj = ROOT / "report" / "pages.json"
+    pj = ROOT / "report" / (vtag("pages") + ".json")
     if pass2 and pj.exists():
         pages = json.loads(pj.read_text())
-    raw = "\n\n".join(p.read_text(encoding="utf8") for p in sorted(SRC.glob("*.md")))
+    raw = "\n\n".join(p.read_text(encoding="utf8") for p in sorted(SRC.glob("*.md")) if VOLUMES[VOL]["files"](p.name))
     raw, suf = resolve_citations(raw, C)
     md, reg = process(raw, C)
     refs_md = reference_blocks(C, suf)
@@ -339,7 +358,7 @@ def build(pass2=False):
         print("MISSING KEYS:", sorted(C.missing)); 
     tmp = Path(tempfile.mkdtemp())
     (tmp / "body.md").write_text(md, encoding="utf8")
-    (ROOT / "report" / "_built.md").write_text(md, encoding="utf8")
+    (ROOT / "report" / (vtag("_built") + ".md")).write_text(md, encoding="utf8")
     raw_docx = tmp / "raw.docx"
     subprocess.run(["pandoc", str(tmp / "body.md"), "-f", "markdown+pipe_tables+fenced_divs+raw_attribute-smart", "-o", str(raw_docx),
                     f"--resource-path={ROOT}", "-M", "dir=rtl", "-M", "lang=fa-IR", "--columns=10"], check=True, cwd=ROOT)
@@ -347,11 +366,16 @@ def build(pass2=False):
     DIST.mkdir(exist_ok=True)
     out = DIST / f"{NAME}.docx"
     postprocess(raw_docx, out, HEADER, TITLE)
-    (ROOT / "report" / "registry.json").write_text(json.dumps({k: [(n, key, t) for n, key, t in v] for k, v in reg.items()}, ensure_ascii=False))
+    (ROOT / "report" / (vtag("registry") + ".json")).write_text(json.dumps({k: [(n, key, t) for n, key, t in v] for k, v in reg.items()}, ensure_ascii=False))
     print("docx:", out.stat().st_size, "bytes; cited refs:", len(C.used), "; figs", len(reg["fig"]), "tabs", len(reg["tab"]), "boxes", len(reg["box"]))
     return C
 
 
 if __name__ == "__main__":
-    c = build("--pass2" in sys.argv)
-    sys.exit(1 if c.missing else 0)
+    bad = False
+    for v in (["main", "annex"] if "--all" in sys.argv else ["annex"] if "annex" in sys.argv else ["main"]):
+        set_volume(v)
+        print("==", v)
+        c = build("--pass2" in sys.argv)
+        bad = bad or bool(c.missing)
+    sys.exit(1 if bad else 0)

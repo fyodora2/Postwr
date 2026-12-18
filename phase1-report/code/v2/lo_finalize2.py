@@ -5,7 +5,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 DIST = ROOT / "dist"
-NAME = "Phase1_PostWar_Industrial_Policy_Report"
+NAMES = {"main": "Phase1_PostWar_Industrial_Policy_Report", "annex": "Phase1_PostWar_Industrial_Policy_Annexes"}
+VOL = "annex" if "annex" in sys.argv else "main"
+NAME = NAMES[VOL]
+TAG = "" if VOL == "main" else "_annex"
 FA = str.maketrans("۰۱۲۳۴۵۶۷۸۹", "0123456789")
 
 
@@ -41,13 +44,18 @@ def main(save_docx=False):
             print("numeral setting failed:", e)
         desktop = smgr.createInstanceWithContext("com.sun.star.frame.Desktop", ctx)
         doc = desktop.loadComponentFromURL((DIST / f"{NAME}.docx").as_uri(), "_blank", 0, (pv("Hidden", True),))
+        try:  # footnote numbers (anchor and note) in Persian digits
+            from com.sun.star.style.NumberingType import NUMBER_EAST_ARABIC_INDIC
+            doc.getFootnoteSettings().NumberingType = NUMBER_EAST_ARABIC_INDIC
+        except Exception as e:
+            print("footnote numbering failed:", e)
         idx = doc.getDocumentIndexes()
         for _ in range(2):
             for i in range(idx.getCount()):
                 idx.getByIndex(i).update()
         vc = doc.getCurrentController().getViewCursor()
         pages, num = {}, {"FigNum": "fig", "TabNum": "tab", "BoxNum": "box"}
-        reg = json.loads((ROOT / "report" / "registry.json").read_text())
+        reg = json.loads((ROOT / "report" / f"registry{TAG}.json").read_text())
         kind_keys = {k: {n: key for n, key, _ in v} for k, v in reg.items()}
         en = doc.getText().createEnumeration()
         hcount = 0
@@ -72,7 +80,7 @@ def main(save_docx=False):
         total = doc.getCurrentController().getPropertyValue("PageCount") if False else None
         vc.jumpToLastPage()
         total = vc.getPage()
-        (ROOT / "report" / "pages.json").write_text(json.dumps(pages))
+        (ROOT / "report" / f"pages{TAG}.json").write_text(json.dumps(pages))
         doc.storeToURL((DIST / f"{NAME}.pdf").as_uri(), (pv("FilterName", "writer_pdf_Export"),))
         if save_docx:
             doc.storeToURL((DIST / f"{NAME}_lo.docx").as_uri(), (pv("FilterName", "MS Word 2007 XML"),))

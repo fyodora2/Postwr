@@ -3,6 +3,7 @@ G1 citations      every {S-..} / {key} resolves to a reference; no unresolved ke
 G2 number tie     numbers in key tables and sentences equal the values recomputed from data/*.csv
 G3 leakage/tells  process leakage, internal-document references, dashes, contrastive-negation habits, stock phrases
 G4 form           prose paragraphs 150-300 words; every character is present in the B Nazanin font
+G5 persian prose  no first/second-person verbs, no filler phrases, no Latin letters outside footnotes/glossary (fa_lint.py)
 Usage: python3 -I code/v2/gates.py            (checks report/src and report/_built.md)
 The functions take text as arguments so that test_gates.py can plant faults and require the gate to fail."""
 import csv, glob, re, sys
@@ -131,6 +132,7 @@ def run(root=ROOT):
     built = (root / "report" / "_built.md").read_text(encoding="utf8")
     refs = {r["key"] for r in csv.DictReader(open(root / "references" / "references.csv", encoding="utf-8-sig"))}
     cards = {r["card"] for r in csv.DictReader(open(root / "references" / "card_ref.csv", encoding="utf-8-sig"))}
+    import fa_lint
     res = {
         "G1 citations": g1_citations(src, refs, cards, built),
         "G2 number tie": g2_numbers(src, expected_ties(root)),
@@ -138,6 +140,11 @@ def run(root=ROOT):
         "G4 paragraphs": paragraph_errors(src),
         "G4 glyphs": glyph_errors(built),
     }
+    res.update(fa_lint.run(src))
+    for k in [k for k in res if k.startswith("P")]:
+        res["G5 " + k] = res.pop(k)
+    res["G1 citations (annex)"] = g1_citations({k: v for k, v in src.items() if k[:2] in ("80", "91", "95", "96", "99")}, refs, cards,
+                                                (root / "report" / "_built_annex.md").read_text(encoding="utf8")) if (root / "report" / "_built_annex.md").exists() else ["annex build missing"]
     return res
 
 
