@@ -1,0 +1,204 @@
+{
+ "concentration": [
+  {
+   "series": "exports_BACI_2024",
+   "total_usd_bn": 13.3,
+   "top1": "China",
+   "top1_share": 0.334,
+   "topN_share": 0.736,
+   "n": 5,
+   "hhi_lower_bound": 1621.369,
+   "china_share": 0.334
+  },
+  {
+   "series": "exports_IRICA_SY1403",
+   "total_usd_bn": 57.844,
+   "top1": "China",
+   "top1_share": 0.257,
+   "topN_share": 0.823,
+   "n": 7,
+   "hhi_lower_bound": 1428.142,
+   "china_share": 0.257
+  },
+  {
+   "series": "imports_BACI_2024",
+   "total_usd_bn": 22.6,
+   "top1": "China",
+   "top1_share": 0.396,
+   "topN_share": 0.778,
+   "n": 5,
+   "hhi_lower_bound": 1992.836,
+   "china_share": 0.396
+  },
+  {
+   "series": "imports_IRICA_SY1403",
+   "total_usd_bn": 72.375,
+   "top1": "UAE",
+   "top1_share": 0.304,
+   "topN_share": 0.839,
+   "n": 7,
+   "hhi_lower_bound": 1956.693,
+   "china_share": 0.267
+  }
+ ],
+ "complementarity": {
+  "China": {
+   "michaely_tdm": 0.675,
+   "michaely_baci_top10": 0.501,
+   "finger_kreinin_lower_bound": 0.137
+  },
+  "Oman": {
+   "michaely_tdm": 0.169,
+   "michaely_baci_top10": 0.041,
+   "finger_kreinin_lower_bound": 0.253
+  },
+  "Russia": {
+   "michaely_tdm": 0.203,
+   "michaely_baci_top10": 0.095,
+   "finger_kreinin_lower_bound": 0.207
+  },
+  "Spain": {
+   "michaely_tdm": 0.578,
+   "michaely_baci_top10": 0.502,
+   "finger_kreinin_lower_bound": 0.221
+  }
+ },
+ "industry": {
+  "rank_ws": {
+   "food_agri": 2,
+   "pharma_medical": 7,
+   "parts_equipment": 1,
+   "machinery": 4,
+   "energy_power": 3,
+   "petrochem_chem": 9,
+   "steel_metals": 7,
+   "transport_logistics": 4,
+   "industrial_it": 6,
+   "dual_use": 10
+  },
+  "top6_base": [
+   "energy_power",
+   "food_agri",
+   "industrial_it",
+   "machinery",
+   "parts_equipment",
+   "transport_logistics"
+  ],
+  "mc_top6_prob": {
+   "parts_equipment": 0.964,
+   "food_agri": 0.885,
+   "energy_power": 0.797,
+   "machinery": 0.749,
+   "transport_logistics": 0.756,
+   "industrial_it": 0.644,
+   "steel_metals": 0.465,
+   "pharma_medical": 0.458,
+   "petrochem_chem": 0.272,
+   "dual_use": 0.01
+  },
+  "oat_max_change": 1,
+  "spearman_ws_vs_topsis": 0.9268464986450383
+ },
+ "partner_fit_top": {
+  "food_agri": "Russia",
+  "pharma_medical": "China",
+  "parts_equipment": "China",
+  "machinery": "China",
+  "energy_power": "China",
+  "petrochem_chem": "Russia",
+  "steel_metals": "Oman",
+  "transport_logistics": "China",
+  "industrial_it": "China"
+ },
+ "channel_ranking": {
+  "Oman": 8.11,
+  "Russia": 7.11,
+  "China": 6.0,
+  "Spain": 3.22
+ },
+ "scenario": [
+  {
+   "strategy": "S1_china_concentration",
+   "world_state": "A_durable_ceasefire_relief",
+   "mean_shortfall": 0.032,
+   "p95_shortfall": 0.23,
+   "p_loss_gt20pct": 0.056,
+   "hhi": 5150.0,
+   "cost_premium": 0.042
+  },
+  {
+   "strategy": "S1_china_concentration",
+   "world_state": "B_prolonged_coercive_bargaining",
+   "mean_shortfall": 0.077,
+   "p95_shortfall": 0.394,
+   "p_loss_gt20pct": 0.142,
+   "hhi": 5150.0,
+   "cost_premium": 0.042
+  },
+  {
+   "strategy": "S1_china_concentration",
+   "world_state": "C_escalation",
+   "mean_shortfall": 0.155,
+   "p95_shortfall": 0.506,
+   "p_loss_gt20pct": 0.309,
+   "hhi": 5150.0,
+   "cost_premium": 0.042
+  },
+  {
+   "strategy": "S2_partner_diversification",
+   "world_state": "A_durable_ceasefire_relief",
+   "mean_shortfall": 0.039,
+   "p95_shortfall": 0.174,
+   "p_loss_gt20pct": 0.039,
+   "hhi": 2358.0,
+   "cost_premium": 0.07
+  },
+  {
+   "strategy": "S2_partner_diversification",
+   "world_state": "B_prolonged_coercive_bargaining",
+   "mean_shortfall": 0.092,
+   "p95_shortfall": 0.289,
+   "p_loss_gt20pct": 0.124,
+   "hhi": 2358.0,
+   "cost_premium": 0.07
+  },
+  {
+   "strategy": "S2_partner_diversification",
+   "world_state": "C_escalation",
+   "mean_shortfall": 0.163,
+   "p95_shortfall": 0.381,
+   "p_loss_gt20pct": 0.326,
+   "hhi": 2358.0,
+   "cost_premium": 0.07
+  },
+  {
+   "strategy": "S3_domestic_capacity",
+   "world_state": "A_durable_ceasefire_relief",
+   "mean_shortfall": 0.036,
+   "p95_shortfall": 0.181,
+   "p_loss_gt20pct": 0.037,
+   "hhi": 2450.0,
+   "cost_premium": 0.085
+  },
+  {
+   "strategy": "S3_domestic_capacity",
+   "world_state": "B_prolonged_coercive_bargaining",
+   "mean_shortfall": 0.083,
+   "p95_shortfall": 0.266,
+   "p_loss_gt20pct": 0.121,
+   "hhi": 2450.0,
+   "cost_premium": 0.085
+  },
+  {
+   "strategy": "S3_domestic_capacity",
+   "world_state": "C_escalation",
+   "mean_shortfall": 0.156,
+   "p95_shortfall": 0.369,
+   "p_loss_gt20pct": 0.321,
+   "hhi": 2450.0,
+   "cost_premium": 0.085
+  }
+ ],
+ "breakeven_mean_china_p": 0.3,
+ "breakeven_p95_china_p": 0.1
+}
