@@ -200,5 +200,201 @@
   }
  ],
  "breakeven_mean_china_p": 0.3,
- "breakeven_p95_china_p": 0.1
+ "breakeven_p95_china_p": 0.1,
+ "scenario_correlation": [
+  {
+   "world_state": "B_prolonged_coercive_bargaining",
+   "rho": 0.0,
+   "strategy": "S1_china_concentration",
+   "mean_shortfall": 0.078,
+   "p95_shortfall": 0.401,
+   "p_loss_gt20pct": 0.145
+  },
+  {
+   "world_state": "B_prolonged_coercive_bargaining",
+   "rho": 0.0,
+   "strategy": "S2_partner_diversification",
+   "mean_shortfall": 0.09,
+   "p95_shortfall": 0.281,
+   "p_loss_gt20pct": 0.123
+  },
+  {
+   "world_state": "B_prolonged_coercive_bargaining",
+   "rho": 0.0,
+   "strategy": "S3_domestic_capacity",
+   "mean_shortfall": 0.081,
+   "p95_shortfall": 0.262,
+   "p_loss_gt20pct": 0.114
+  },
+  {
+   "world_state": "B_prolonged_coercive_bargaining",
+   "rho": 0.3,
+   "strategy": "S1_china_concentration",
+   "mean_shortfall": 0.079,
+   "p95_shortfall": 0.42,
+   "p_loss_gt20pct": 0.154
+  },
+  {
+   "world_state": "B_prolonged_coercive_bargaining",
+   "rho": 0.3,
+   "strategy": "S2_partner_diversification",
+   "mean_shortfall": 0.091,
+   "p95_shortfall": 0.326,
+   "p_loss_gt20pct": 0.155
+  },
+  {
+   "world_state": "B_prolonged_coercive_bargaining",
+   "rho": 0.3,
+   "strategy": "S3_domestic_capacity",
+   "mean_shortfall": 0.082,
+   "p95_shortfall": 0.304,
+   "p_loss_gt20pct": 0.145
+  },
+  {
+   "world_state": "B_prolonged_coercive_bargaining",
+   "rho": 0.6,
+   "strategy": "S1_china_concentration",
+   "mean_shortfall": 0.076,
+   "p95_shortfall": 0.432,
+   "p_loss_gt20pct": 0.153
+  },
+  {
+   "world_state": "B_prolonged_coercive_bargaining",
+   "rho": 0.6,
+   "strategy": "S2_partner_diversification",
+   "mean_shortfall": 0.089,
+   "p95_shortfall": 0.369,
+   "p_loss_gt20pct": 0.171
+  },
+  {
+   "world_state": "B_prolonged_coercive_bargaining",
+   "rho": 0.6,
+   "strategy": "S3_domestic_capacity",
+   "mean_shortfall": 0.079,
+   "p95_shortfall": 0.348,
+   "p_loss_gt20pct": 0.157
+  },
+  {
+   "world_state": "C_escalation",
+   "rho": 0.0,
+   "strategy": "S1_china_concentration",
+   "mean_shortfall": 0.156,
+   "p95_shortfall": 0.504,
+   "p_loss_gt20pct": 0.312
+  },
+  {
+   "world_state": "C_escalation",
+   "rho": 0.0,
+   "strategy": "S2_partner_diversification",
+   "mean_shortfall": 0.163,
+   "p95_shortfall": 0.381,
+   "p_loss_gt20pct": 0.321
+  },
+  {
+   "world_state": "C_escalation",
+   "rho": 0.0,
+   "strategy": "S3_domestic_capacity",
+   "mean_shortfall": 0.157,
+   "p95_shortfall": 0.371,
+   "p_loss_gt20pct": 0.325
+  },
+  {
+   "world_state": "C_escalation",
+   "rho": 0.3,
+   "strategy": "S1_china_concentration",
+   "mean_shortfall": 0.154,
+   "p95_shortfall": 0.514,
+   "p_loss_gt20pct": 0.32
+  },
+  {
+   "world_state": "C_escalation",
+   "rho": 0.3,
+   "strategy": "S2_partner_diversification",
+   "mean_shortfall": 0.162,
+   "p95_shortfall": 0.416,
+   "p_loss_gt20pct": 0.347
+  },
+  {
+   "world_state": "C_escalation",
+   "rho": 0.3,
+   "strategy": "S3_domestic_capacity",
+   "mean_shortfall": 0.155,
+   "p95_shortfall": 0.408,
+   "p_loss_gt20pct": 0.343
+  },
+  {
+   "world_state": "C_escalation",
+   "rho": 0.6,
+   "strategy": "S1_china_concentration",
+   "mean_shortfall": 0.158,
+   "p95_shortfall": 0.534,
+   "p_loss_gt20pct": 0.342
+  },
+  {
+   "world_state": "C_escalation",
+   "rho": 0.6,
+   "strategy": "S2_partner_diversification",
+   "mean_shortfall": 0.165,
+   "p95_shortfall": 0.453,
+   "p_loss_gt20pct": 0.375
+  },
+  {
+   "world_state": "C_escalation",
+   "rho": 0.6,
+   "strategy": "S3_domestic_capacity",
+   "mean_shortfall": 0.158,
+   "p95_shortfall": 0.453,
+   "p_loss_gt20pct": 0.365
+  }
+ ],
+ "valuation_breakeven": [
+  {
+   "world_state": "B_prolonged_coercive_bargaining",
+   "measure": "mean_shortfall",
+   "alternative": "S2_partner_diversification",
+   "lambda_breakeven": null
+  },
+  {
+   "world_state": "B_prolonged_coercive_bargaining",
+   "measure": "mean_shortfall",
+   "alternative": "S3_domestic_capacity",
+   "lambda_breakeven": null
+  },
+  {
+   "world_state": "B_prolonged_coercive_bargaining",
+   "measure": "p95_shortfall",
+   "alternative": "S2_partner_diversification",
+   "lambda_breakeven": 0.2770771720199673
+  },
+  {
+   "world_state": "B_prolonged_coercive_bargaining",
+   "measure": "p95_shortfall",
+   "alternative": "S3_domestic_capacity",
+   "lambda_breakeven": 0.3439330122835665
+  },
+  {
+   "world_state": "C_escalation",
+   "measure": "mean_shortfall",
+   "alternative": "S2_partner_diversification",
+   "lambda_breakeven": null
+  },
+  {
+   "world_state": "C_escalation",
+   "measure": "mean_shortfall",
+   "alternative": "S3_domestic_capacity",
+   "lambda_breakeven": null
+  },
+  {
+   "world_state": "C_escalation",
+   "measure": "p95_shortfall",
+   "alternative": "S2_partner_diversification",
+   "lambda_breakeven": 0.23314108622715168
+  },
+  {
+   "world_state": "C_escalation",
+   "measure": "p95_shortfall",
+   "alternative": "S3_domestic_capacity",
+   "lambda_breakeven": 0.3217459531371312
+  }
+ ]
 }

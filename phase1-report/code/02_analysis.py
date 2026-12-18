@@ -146,5 +146,28 @@ pv=sens.pivot(index="china_p",columns="strategy",values="mean_shortfall"); be=pv
 out["breakeven_mean_china_p"]=float(be.index.min()) if len(be) else None
 pv95=sens.pivot(index="china_p",columns="strategy",values="p95_shortfall"); be95=pv95[pv95["S2_partner_diversification"]<pv95["S1_china_concentration"]]
 out["breakeven_p95_china_p"]=float(be95.index.min()) if len(be95) else None
+# 6c. correlated disruptions: Gaussian one-factor copula over the six sources (rho = common-shock loading); marginals stay at the state priors.
+from scipy.stats import norm
+corr=[]
+for st in ["B_prolonged_coercive_bargaining","C_escalation"]:
+    pp=np.array(state_p[st]); thr=norm.ppf(pp)
+    for rho in [0.0,0.3,0.6]:
+        K=20000; f=rng.standard_normal((K,1)); e=rng.standard_normal((K,6)); z=np.sqrt(rho)*f+np.sqrt(1-rho)*e
+        hit=z<thr; sev=rng.beta(*sev_ab,(K,6))
+        for sn,x in mix.items():
+            x=np.array(x); loss=(x*hit*sev).sum(1)
+            corr.append(dict(world_state=st,rho=rho,strategy=sn,mean_shortfall=loss.mean(),p95_shortfall=np.percentile(loss,95),p_loss_gt20pct=(loss>.2).mean()))
+corr=pd.DataFrame(corr); corr.to_csv(D/"scenario_correlation.csv",index=False); out["scenario_correlation"]=corr.round(3).to_dict("records")
+# 6d. valuation break-even: total cost = cost_premium + lam * shortfall-measure; lam = value placed on one point of shortfall relative to one point of price premium.
+# On the MEAN measure the alternatives never beat S1 in state B (their mean shortfall is higher) -> reported as None; on the TAIL (p95) measure a finite lam exists.
+vb=[]
+for st in ["B_prolonged_coercive_bargaining","C_escalation"]:
+    base=sc[sc.world_state==st].set_index("strategy")
+    for meas in ["mean_shortfall","p95_shortfall"]:
+        for alt in ["S2_partner_diversification","S3_domestic_capacity"]:
+            dp=base.loc[alt,"cost_premium"]-base.loc["S1_china_concentration","cost_premium"]
+            ds=base.loc["S1_china_concentration",meas]-base.loc[alt,meas]
+            vb.append(dict(world_state=st,measure=meas,alternative=alt,lambda_breakeven=(float(dp/ds) if ds>0 else None)))
+pd.DataFrame(vb).to_csv(D/"valuation_breakeven.csv",index=False); out["valuation_breakeven"]=vb
 json.dump(out,open(D/"results.json","w"),ensure_ascii=False,indent=1,default=float)
 print("analysis done")

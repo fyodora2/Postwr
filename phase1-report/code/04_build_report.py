@@ -57,13 +57,14 @@ def main():
     title = ("# طراحی الگوی توسعه صنعتی پساجنگ\n\n## گزارش فاز نخست: طراحی مدل و تعیین نیاز داده\n\n"
              "**Designing a Post-War Industrial Development Model — Phase 1 Report**\n\n"
              "اندیشکدهٔ پیشرفت صنعتی و اقتصاد تاب‌آور — در همکاری با پژوهشکدهٔ سیاستگذاری دانشگاه صنعتی شریف\n\n"
-             "نسخهٔ پیش‌نویس برای بازبینی؛ دسامبر ۲۰۲۶ (آذر–دی ۱۴۰۵). داده‌ها تا ۱۸ دسامبر ۲۰۲۶.\n\n"
+             "نسخهٔ پیش‌نویس برای بازبینی؛ دسامبر ۲۰۲۶ (آذر–دی ۱۴۰۵). داده‌ها تا ۱۸ دسامبر ۲۰۲۶. بازبینی انجام‌شده «درون‌پروژه‌ای و توسط هوش مصنوعی» است و داوری همتا یا بررسی بیرونی نیست (پیوست ث و خ).\n\n"
              "> یادداشت وضعیت: این نسخه پیش‌نویس بازبینی است. امتیازهای ماتریس «قضاوت ساختاریافتهٔ تحلیلگر» هستند و فروض سناریوها پیش‌بینی نیستند؛ خلأهای داده در پیوست ب ثبت شده است.\n\n---\n\n")
     body = [Path(ROOT / "executive-summary.md").read_text(encoding="utf8")]
     chapters = sorted(glob.glob(str(ROOT / "chapters" / "*.md")))
     for f in chapters:
         body.append(Path(f).read_text(encoding="utf8"))
-    body.extend(ap[k] for k in sorted(ap))
+    ORDER = {"ا": 0, "ب": 1, "پ": 2, "ج": 3, "ث": 4, "ح": 5, "خ": 6}
+    body.extend(ap[k] for k in sorted(ap, key=lambda n: (ORDER.get(n[0], 9), n)))
     body.append(reg)
     full = "\n\n---\n\n".join(body).replace("../figures/", "figures/")
     # table of contents from level-1 and level-2 headings

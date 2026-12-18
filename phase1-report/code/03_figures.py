@@ -70,3 +70,18 @@ ax.barh([fa(PAR.get(c,"ایران")) if c!="Iran" else fa("ایران") for c in
 for i,(v,r) in enumerate(zip(ec.atlas_eci,ec.atlas_rank_2024)): ax.text(v+(.03 if v>=0 else -.03),i,fa(f"رتبه {r}"),va="center",ha="left" if v>=0 else "right",fontsize=8)
 ax.axvline(0,color="k",lw=.6); ax.set_xlabel(fa("شاخص پیچیدگی اقتصادی (اطلس، داده ۲۰۲۴)")); ax.set_xlim(-1,1.7); save("F8_eci")
 print("figures done")
+
+# F9 correlated disruptions (state B) and valuation break-even
+cr=pd.read_csv(D/"scenario_correlation.csv"); vb=pd.read_csv(D/"valuation_breakeven.csv")
+SN={"S1_china_concentration":"تمرکز بر چین","S2_partner_diversification":"تنوع شرکا","S3_domestic_capacity":"توان داخلی"}
+fig,axs=plt.subplots(1,2,figsize=(10,3.8))
+g=cr[cr.world_state=="B_prolonged_coercive_bargaining"]
+for (s,col) in zip(SN,[C2,C1,C3]):
+    h=g[g.strategy==s]; axs[0].plot(h.rho,h.p95_shortfall*100,marker="o",color=col,label=fa(SN[s]))
+axs[0].set_xlabel(fa("ضریب بار عامل مشترک (هم‌بستگی اختلال‌ها)")); axs[0].set_ylabel(fa("صدک ۹۵ کمبود (٪)")); axs[0].set_title(fa("حالت ب: اثر هم‌بستگی بر دُم"),fontsize=9); axs[0].legend(frameon=False,fontsize=8)
+b=vb[vb.measure=="p95_shortfall"]; xs=np.arange(2); w=.35
+for i,(st,lab) in enumerate([("B_prolonged_coercive_bargaining","حالت ب"),("C_escalation","حالت ج")]):
+    h=b[b.world_state==st].set_index("alternative").lambda_breakeven
+    axs[1].bar(xs+(i-.5)*w,[h["S2_partner_diversification"],h["S3_domestic_capacity"]],w,label=fa(lab),color=[C1,C2][i])
+axs[1].set_xticks(xs); axs[1].set_xticklabels([fa("تنوع شرکا"),fa("توان داخلی")]); axs[1].set_ylabel(fa("ضریب سربه‌سر (نقطهٔ پریمیوم به ازای هر نقطهٔ کمبود دُم)")); axs[1].set_title(fa("ارزشی که کمبود دُم باید داشته باشد تا جایگزین‌ها بهتر شوند"),fontsize=9); axs[1].legend(frameon=False,fontsize=8)
+save("F9_correlation_valuation")
