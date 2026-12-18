@@ -4,8 +4,8 @@
 
 | مسیر | محتوا |
 |---|---|
-| `dist/Phase1_PostWar_Industrial_Policy_Report.docx` و `.pdf` | جلد اصلی (۸۰ صفحه): ارجاع APA، ارقام فارسی، B Nazanin، پانویس برای اصل انگلیسی اصطلاح‌ها |
-| `dist/Phase1_PostWar_Industrial_Policy_Annexes.docx` و `.pdf` | جلد پیوست‌ها (۲۵ صفحه): روش محاسبه‌ها، فرم‌ها، خلأهای داده، روبریک؛ شمارهٔ شکل و جدول و فهرست منابع مستقل |
+| `dist/Phase1_PostWar_Industrial_Policy_Report.docx` و `.pdf` | جلد اصلی (۹۲ صفحه): ارجاع APA، ارقام فارسی، B Nazanin، پانویس برای اصل انگلیسی اصطلاح‌ها |
+| `dist/Phase1_PostWar_Industrial_Policy_Annexes.docx` و `.pdf` | جلد پیوست‌ها (۲۷ صفحه): روش محاسبه‌ها، فرم‌ها، خلأهای داده، روبریک؛ شمارهٔ شکل و جدول و فهرست منابع مستقل |
 | `report/src/*.md` | متن مبدأ؛ فایل‌های `00` تا `29` و `90` جلد اصلی‌اند و `80`، `91`، `95`، `96` و `99` جلد پیوست‌ها |
 | `report/figures/` | ۲۶ شکل (۱۵ طرح مفهومی، ۱۱ نمودار داده)؛ سه شکل تازهٔ محاسبه در `code/v2/figs_calc.py` |
 | `references/` | `references.csv` (۸۷ منبع)، `card_ref.csv`، `make_refs.py` |

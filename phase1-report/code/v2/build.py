@@ -47,7 +47,7 @@ ALIAS = {"states": "f02_states", "logic": "f01_logic", "iran8994": "d10_iran8994
          "funnel": "f05_funnel", "shocks": "f06_shocks", "partners": "f07_partners", "regulation": "f08_regulation",
          "hhi": "d04_hhi", "origins": "d02_origins", "effective": "d03_effective", "comp": "d05_complementarity",
          "eci": "d06_eci", "mcdm": "d07_mcdm", "scen": "d08_scenarios", "sens": "d09_sensitivity", "evidence": "f09_evidence",
-         "field": "f10_field", "governance": "f11_governance", "gantt": "f12_gantt", "risk": "f13_risk", "basket": "d01_basket", "calcmap": "f14_analysis_map", "worked": "d11_worked", "yield": "f15_framework_yield"}
+         "field": "f10_field", "governance": "f11_governance", "gantt": "f12_gantt", "risk": "f13_risk", "basket": "d01_basket", "calcmap": "f14_analysis_map", "worked": "d11_worked", "yield": "f15_framework_yield", "scope": "f16_scope"}
 FA = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
 ORD_NAMES = ["الف", "ب", "ج", "د", "ه", "و"]
 

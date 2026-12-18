@@ -49,8 +49,13 @@ for label, bad, fn in (("first person verb", "در این بخش دادهٔ با
                        ("first person 'ما'", "ما این شاخص را برگزیدیم.", fa_lint.p1_person),
                        ("second person verb", "جدول را ببینید و توجه کنید.", fa_lint.p2_second),
                        ("filler", "لازم به ذکر است که این شاخص مهم است.", fa_lint.p3_filler),
-                       ("Latin in prose", "شاخص HHI تمرکز را نشان می‌دهد.", fa_lint.p4_latin)):
+                       ("Latin in prose", "شاخص HHI تمرکز را نشان می‌دهد.", fa_lint.p4_latin),
+                       ("Gregorian month", "این داده در دسامبر ۲۰۲۶ گردآوری شد.", fa_lint.p5_wording),
+                       ("non-word مکملی", "شاخص مکملی تجاری محاسبه شد.", fa_lint.p5_wording),
+                       ("hedging", "در این بخش حدود اعتبار یافته‌ها بحث می‌شود.", fa_lint.p5_wording)):
     expect(f"fault G5: {label}", fn(bad), True)
 expect("control G5: Latin inside footnote is allowed", fa_lint.p4_latin("شاخص تمرکز^[Herfindahl-Hirschman Index (HHI)] نشان می‌دهد."), False)
+expect("control G5: datemap table may name Gregorian months", fa_lint.p5_wording("@@TAB datemap | t | n\n| دی | ژانویه |\n"), False)
+expect("control G5: Shamsi month is fine", fa_lint.p5_wording("در آذر ۱۴۰۵ ثبت شد و شاخص مکمل است."), False)
 expect("control G5: third-person verb is not flagged", fa_lint.p2_second("او می‌آید و می‌گوید و می‌شود."), False)
 sys.exit(0 if ok else 1)

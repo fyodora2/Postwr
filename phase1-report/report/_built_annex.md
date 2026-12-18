@@ -19,7 +19,7 @@
 :::
 
 ::: {custom-style="CoverMeta"}
-آذر ۱۴۰۵ (دسامبر ۲۰۲۶)
+آذر ۱۴۰۵
 :::
 
 ```{=openxml}
@@ -36,11 +36,11 @@
 :::
 
 ::: {custom-style="InfoHead"}
-حدود اعتبار
+کاربرد پیوست‌ها
 :::
 
 ::: {custom-style="InfoText"}
-امتیازهای صنعت و شریک داوری ساختاریافتهٔ تحلیلگرند و عددهای سناریو پیش‌بینی نیستند. بازبینی انجام‌شده درون‌پروژه‌ای بوده و داوری همتا نیست. فرم‌ها هنوز در عمل آزموده نشده‌اند.
+امتیازهای صنعت و شریک بر پایهٔ روبریک پیوست پ تعیین می‌شوند و عددهای سناریو وضعیت‌های تحلیلی‌اند. شرح تولید و بازبینی گزارش در پیوست الف، بندهای ۶ و ۷ آمده است. فرم‌ها در فاز دوم در میدان به کار می‌روند.
 :::
 
 ::: {custom-style="TOCTitle"}
@@ -52,7 +52,7 @@
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">الف-۱. تمرکز، سهم مؤثر و مکملی</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۵</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">الف-۱. تمرکز، سهم مؤثر و مکمل‌بودن</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۵</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
@@ -72,67 +72,75 @@
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">الف-۶. بازتولیدپذیری و محدودیت‌ها</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۸</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">الف-۶. بازتولیدپذیری و حدود کاربرد</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۸</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:b/><w:rtl/></w:rPr><w:t xml:space="preserve">پیوست ب: فرم‌ها و ابزارهای کار</w:t></w:r><w:r><w:rPr><w:b/><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:b/><w:rtl/></w:rPr><w:t>۹</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">الف-۷. تولید و بازبینی گزارش</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۹</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">ب-۱. واژه‌نامه</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۹</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">الف-۸. تبدیل تاریخ‌ها</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۹</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">ب-۲. فهرست حداقل داده</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۰</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:b/><w:rtl/></w:rPr><w:t xml:space="preserve">پیوست ب: فرم‌ها و ابزارهای کار</w:t></w:r><w:r><w:rPr><w:b/><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:b/><w:rtl/></w:rPr><w:t>۱۱</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">ب-۳. شناسنامهٔ صنعت</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۱</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">ب-۱. واژه‌نامه</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۱</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">ب-۴. شناسنامهٔ کشور</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۲</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">ب-۲. فهرست حداقل داده</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۲</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">ب-۵. فرم ماتریس صنعت و کشور</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۳</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">ب-۳. شناسنامهٔ صنعت</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۳</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">ب-۶. راهنمای مصاحبهٔ نیمه‌ساختاریافته</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۳</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">ب-۴. شناسنامهٔ کشور</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۴</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">ب-۷. پیش‌نویس پرسش‌نامهٔ بنگاهی</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۴</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">ب-۵. فرم ماتریس صنعت و کشور</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۵</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">ب-۸. فرم ارزیابی کیفیت و دسترسی داده</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۴</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">ب-۶. راهنمای مصاحبهٔ نیمه‌ساختاریافته</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۵</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">ب-۹. فرم ممیزی شواهد و ثبت استفاده از هوش مصنوعی</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۵</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">ب-۷. پیش‌نویس پرسش‌نامهٔ بنگاهی</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۶</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">ب-۱۰. شناسنامهٔ تکمیل‌شدهٔ چهار شریک</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۶</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">ب-۸. فرم ارزیابی کیفیت و دسترسی داده</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۶</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:b/><w:rtl/></w:rPr><w:t xml:space="preserve">پیوست پ: خلأهای داده و روبریک امتیازدهی</w:t></w:r><w:r><w:rPr><w:b/><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:b/><w:rtl/></w:rPr><w:t>۲۰</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">ب-۹. فرم ممیزی شواهد و ثبت استفاده از هوش مصنوعی</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۷</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">پ-۱. خلأهای داده و راه بستن آن‌ها</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۲۰</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">ب-۱۰. شناسنامهٔ تکمیل‌شدهٔ چهار شریک</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۸</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">پ-۲. روبریک امتیازدهی صنایع</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۲۲</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:b/><w:rtl/></w:rPr><w:t xml:space="preserve">پیوست پ: خلأهای داده و روبریک امتیازدهی</w:t></w:r><w:r><w:rPr><w:b/><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:b/><w:rtl/></w:rPr><w:t>۲۲</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:b/><w:rtl/></w:rPr><w:t xml:space="preserve">منابع پیوست‌ها</w:t></w:r><w:r><w:rPr><w:b/><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:b/><w:rtl/></w:rPr><w:t>۲۴</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">پ-۱. خلأهای داده و راه بستن آن‌ها</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۲۲</w:t></w:r></w:p>
+```
+
+```{=openxml}
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8407"/></w:tabs><w:ind w:right="453" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">پ-۲. روبریک امتیازدهی صنایع</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۲۴</w:t></w:r></w:p>
+```
+
+```{=openxml}
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:b/><w:rtl/></w:rPr><w:t xml:space="preserve">منابع پیوست‌ها</w:t></w:r><w:r><w:rPr><w:b/><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:b/><w:rtl/></w:rPr><w:t>۲۶</w:t></w:r></w:p>
 ```
 
 
@@ -146,71 +154,75 @@
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۲. واژه‌نامهٔ اصطلاحات کلیدی گزارش</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۹</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۲. جدول تطبیق تاریخ‌های میلادی و شمسی به‌کاررفته در گزارش</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۰</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۳. فهرست حداقل داده و پیگیری درخواست‌ها</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۰</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۳. واژه‌نامهٔ اصطلاحات کلیدی گزارش</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۱</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۴. فرم شناسنامهٔ صنعت</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۱</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۴. فهرست حداقل داده و پیگیری درخواست‌ها</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۲</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۵. فرم شناسنامهٔ کشور شریک</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۲</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۵. فرم شناسنامهٔ صنعت</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۳</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۶. فرم امتیازدهی ماتریس صنعت و کشور</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۳</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۶. فرم شناسنامهٔ کشور شریک</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۴</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۷. راهنمای مصاحبهٔ ۴۵ تا ۶۰ دقیقه‌ای</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۳</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۷. فرم امتیازدهی ماتریس صنعت و کشور</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۵</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۸. پیش‌نویس پرسش‌نامهٔ پیمایش بنگاهی</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۴</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۸. راهنمای مصاحبهٔ ۴۵ تا ۶۰ دقیقه‌ای</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۵</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۹. فرم ارزیابی کیفیت و دسترسی هر مجموعه داده</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۴</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۹. پیش‌نویس پرسش‌نامهٔ پیمایش بنگاهی</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۶</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۱۰. قاعدهٔ تصمیم برای استفاده از مجموعه داده</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۵</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۱۰. فرم ارزیابی کیفیت و دسترسی هر مجموعه داده</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۶</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۱۱. فرم ممیزی شواهد و منشأ برای هر فصل</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۵</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۱۱. قاعدهٔ تصمیم برای استفاده از مجموعه داده</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۷</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۱۲. ثبت استفاده از هوش مصنوعی</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۶</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۱۲. فرم ممیزی شواهد و منشأ برای هر فصل</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۷</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۱۳. شناسنامهٔ چین</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۶</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۱۳. ثبت استفاده از هوش مصنوعی</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۸</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۱۴. شناسنامهٔ روسیه</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۷</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۱۴. شناسنامهٔ چین</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۸</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۱۵. شناسنامهٔ اسپانیا</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۸</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۱۵. شناسنامهٔ روسیه</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۹</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۱۶. شناسنامهٔ عمان</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۱۸</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۱۶. شناسنامهٔ اسپانیا</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۲۰</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۱۷. خلأهای داده، اثر آن‌ها بر گزارش و درخواست‌های فاز دوم</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۲۰</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۱۷. شناسنامهٔ عمان</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۲۰</w:t></w:r></w:p>
 ```
 
 ```{=openxml}
-<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۱۸. روبریک نمره‌دهی ده معیار ماتریس صنایع</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۲۲</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۱۸. خلأهای داده، اثر آن‌ها بر گزارش و درخواست‌های فاز دوم</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۲۲</w:t></w:r></w:p>
+```
+
+```{=openxml}
+<w:p><w:pPr><w:pStyle w:val="ListLine"/><w:bidi/><w:tabs><w:tab w:val="right" w:leader="dot" w:pos="8820"/></w:tabs><w:ind w:right="40" w:left="0"/></w:pPr><w:r><w:rPr><w:rtl/></w:rPr><w:t xml:space="preserve">جدول ۱۹. روبریک نمره‌دهی ده معیار ماتریس صنایع</w:t></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:tab/></w:r><w:r><w:rPr><w:rtl/></w:rPr><w:t>۲۴</w:t></w:r></w:p>
 ```
 
 
@@ -218,9 +230,9 @@
 
 # پیوست الف: یادداشت روش‌شناختی تحلیل‌های کمّی {.unnumbered}
 
-## الف-۱. تمرکز، سهم مؤثر و مکملی {.unnumbered}
+## الف-۱. تمرکز، سهم مؤثر و مکمل‌بودن {.unnumbered}
 
-شاخص تمرکز هرفیندال-هیرشمن مجموع مربع سهم‌های تأمین‌کنندگان است و در این گزارش بر مقیاس صفر تا ده هزار گزارش می‌شود. چون نام همهٔ تأمین‌کنندگان کوچک در آمار منتشرشده نیامده است، مقدار محاسبه‌شده از روی فهرست شرکای عمده حد پایین شاخص است و مقدار واقعی نمی‌تواند از آن کمتر باشد. سهم مؤثر شریک از اصلاح سهم ظاهری به‌دست می‌آید: بخشی از واردات که از مسیر امارات می‌رسد ولی منشأ چینی دارد، به چین نسبت داده می‌شود. پارامتر این اصلاح سهم کالاهای چینی در واردات مسیر امارات است و چهار مقدار صفر، ۰٫۲۰، ۰٫۳۵ و ۰٫۵۰ آزموده شد. بر پایهٔ آمار گمرک ایران، سهم ظاهری چین ۲۶٫۷ درصد است و با این چهار مقدار به ۲۶٫۷، ۳۲٫۸، ۳۷٫۳ و ۴۱٫۹ درصد می‌رسد. این اصلاح به برآورد منشأ کالاها در گذر از واسطه‌ها وابسته است و بنابراین تنها برای مقایسهٔ بازه‌ای به کار می‌رود، زیرا دو منبع برای سهم چین در واردات ایران تفاوتی نزدیک به دو برابر نشان می‌دهند. شاخص مکملی میکلی میان سبد صادرات هر شریک و سبد واردات ایران محاسبه می‌شود. سبد واردات ایران در پایگاه نخست ۲۵ فصل کالایی را در بر می‌گیرد و در پایگاه دوم از ده فصل نخست واردات ساخته شده است. در پایگاه نخست چین با ۰٫۶۷۵ بالاتر از اسپانیا با ۰٫۵۷۸ است، ولی در پایگاه دوم دو شریک تقریباً برابرند و اسپانیا با ۰٫۵۰۲ اندکی بالاتر از چین با ۰٫۵۰۱ می‌ایستد. بنابراین جایگاه دو شریک نخست به انتخاب سبد حساس است و گزارش در متن بر همین پایه از یک عدد واحد برای تمایز آن‌ها استفاده نمی‌کند. هر دو محاسبه از داده‌های منتشرشده و بدون هیچ‌گونه دادهٔ مجوزدار انجام شده است.
+شاخص تمرکز هرفیندال-هیرشمن مجموع مربع سهم‌های تأمین‌کنندگان است و در این گزارش بر مقیاس صفر تا ده هزار گزارش می‌شود. چون نام همهٔ تأمین‌کنندگان کوچک در آمار منتشرشده نیامده است، مقدار محاسبه‌شده از روی فهرست شرکای عمده حد پایین شاخص است و مقدار واقعی نمی‌تواند از آن کمتر باشد. سهم مؤثر شریک از اصلاح سهم ظاهری به‌دست می‌آید: بخشی از واردات که از مسیر امارات می‌رسد ولی منشأ چینی دارد، به چین نسبت داده می‌شود. پارامتر این اصلاح سهم کالاهای چینی در واردات مسیر امارات است و چهار مقدار صفر، ۰٫۲۰، ۰٫۳۵ و ۰٫۵۰ آزموده شد. بر پایهٔ آمار گمرک ایران، سهم ظاهری چین ۲۶٫۷ درصد است و با این چهار مقدار به ۲۶٫۷، ۳۲٫۸، ۳۷٫۳ و ۴۱٫۹ درصد می‌رسد. این اصلاح به برآورد منشأ کالاها در گذر از واسطه‌ها وابسته است و بنابراین تنها برای مقایسهٔ بازه‌ای به کار می‌رود، زیرا دو منبع برای سهم چین در واردات ایران تفاوتی نزدیک به دو برابر نشان می‌دهند. شاخص مکمل میکلی میان سبد صادرات هر شریک و سبد واردات ایران محاسبه می‌شود. سبد واردات ایران در پایگاه نخست ۲۵ فصل کالایی را در بر می‌گیرد و در پایگاه دوم از ده فصل نخست واردات ساخته شده است. در پایگاه نخست چین با ۰٫۶۷۵ بالاتر از اسپانیا با ۰٫۵۷۸ است، ولی در پایگاه دوم دو شریک تقریباً برابرند و اسپانیا با ۰٫۵۰۲ اندکی بالاتر از چین با ۰٫۵۰۱ می‌ایستد. بنابراین جایگاه دو شریک نخست به انتخاب سبد حساس است و گزارش در متن بر همین پایه از یک عدد واحد برای تمایز آن‌ها استفاده نمی‌کند. هر دو محاسبه از داده‌های منتشرشده و بدون هیچ‌گونه دادهٔ مجوزدار انجام شده است.
 
 ## الف-۲. رتبه‌بندی چندمعیاره و پایداری آن {.unnumbered}
 
@@ -260,9 +272,45 @@
 
 در شبیه‌سازی پایه اختلال منابع مستقل فرض می‌شود، و این فرض خوش‌بینانه است، زیرا یک تصمیم تحریمی یا یک بسته‌شدن مسیر دریایی می‌تواند چند منبع را همزمان مختل کند. برای سنجش اثر این فرض از یک عامل مشترک گاوسی استفاده شد که ضریب بارگذاری آن ۰، ۰٫۳ و ۰٫۶ است و حاشیه‌ها همان احتمال‌های هر وضعیت می‌مانند. با همبستگی ۰٫۶، برتری دامنهٔ نود و پنجم راهبرد دوم بر راهبرد نخست در وضعیت ب از حدود ۱۲ به حدود ۶٫۳ واحد درصد کاهش می‌یابد، و بنابراین سودمندی تنوع‌بخشی به استقلال نسبی منابع وابسته است. آستانهٔ ارزش‌گذاری مقدار جریمه‌ای است که تصمیم‌گیر باید برای هر واحد کمبود قائل شود تا راهبرد گران‌تر به صرفه شود. بر معیار میانگین کمبود، در وضعیت ب هیچ جایگزینی بر راهبرد نخست برتری ندارد و آستانه وجود ندارد، ولی بر معیار دنبالهٔ توزیع آستانه‌ها حدود ۰٫۲۸ برای تنوع‌بخشی و ۰٫۳۴ برای ظرفیت داخلی‌اند. تفسیر درست این است که ترجیح یک راهبرد به نگرش نسبت به خطر دنباله بستگی دارد و داده‌ای ندارد که آن را یکتا کند.
 
-## الف-۶. بازتولیدپذیری و محدودیت‌ها {.unnumbered}
+## الف-۶. بازتولیدپذیری و حدود کاربرد {.unnumbered}
 
-همهٔ اعداد جدول‌ها و نمودارهای داده‌ای از پرونده‌های داده و کدهایی تولید شده‌اند که در مخزن پروژه نگهداری می‌شوند و با یک فرمان بازتولید می‌شوند. دانهٔ تصادفی ثابت است و اجرای دوباره همان اعداد را می‌دهد. با این حال بازتولیدپذیری کد به معنای درستی فرض‌ها نیست. مهم‌ترین محدودیت‌ها چهار مورد هستند. نخست، نمره‌های ماتریس داوری تحلیلگرند و تغییر آن‌ها نتیجه را تغییر می‌دهد. دوم، پارامترهای شبیه‌سازی توضیحی‌اند و از داده برآورد نشده‌اند. سوم، سهم مؤثر شریک بر برآورد منشأ کالا در گذر از واسطه‌ها تکیه دارد و دقت آن را فقط دادهٔ گمرکی خام می‌تواند بسنجد. چهارم، بخشی از کارت‌های شواهد از چکیدهٔ جست‌وجو آمده‌اند و بازخوانی کامل منبع برای آن‌ها انجام نشده است. این چهار محدودیت در فصل نهم با دروازه‌های کیفیت و در فصل دهم با برنامهٔ فاز دوم پیوند خورده‌اند. بازبینی این گزارش را مدل هوش مصنوعی در درون پروژه انجام داده و داوری همتا یا بازبینی بیرونی نبوده است. پیش از استفاده در تصمیم، بازبینی مستقل انسانی لازم است.
+همهٔ اعداد جدول‌ها و نمودارهای داده‌ای از پرونده‌های داده و کدهایی تولید شده‌اند که در مخزن پروژه نگهداری می‌شوند و با یک فرمان بازتولید می‌شوند. دانهٔ تصادفی ثابت است و اجرای دوباره همان اعداد را می‌دهد. بازتولیدپذیری کد درستی فرض‌ها را تضمین نمی‌کند و چهار نکته در کاربرد نتایج باید در نظر باشد. نخست، نمره‌های ماتریس بر پایهٔ روبریک مکتوب تعیین شده‌اند و تغییر آنها نتیجه را تغییر می‌دهد؛ از این رو تحلیل حساسیت وزن‌ها و بازبینی پنل کارشناسی بخشی از روش است. دوم، پارامترهای شبیه‌سازی توضیحی‌اند و از داده برآورد نشده‌اند. سوم، سهم مؤثر شریک بر برآورد منشأ کالا در گذر از واسطه‌ها تکیه دارد و دقت آن را فقط داده گمرکی خام می‌تواند بسنجد. چهارم، بخشی از کارت‌های شواهد از چکیدهٔ نتایج جست‌وجو تهیه شده‌اند و متن کامل منبع آنها در فاز دوم بازخوانی می‌شود. این چهار نکته در فصل نهم با دروازه‌های کیفیت و در فصل دهم با برنامهٔ فاز دوم پیوند خورده‌اند.
+
+## الف-۷. تولید و بازبینی گزارش {.unnumbered}
+
+دستیار هوش مصنوعی در جست‌وجوی منابع، محاسبه‌ها، ساخت جدول‌ها و نمودارها، نگارش پیش‌نویس و اجرای بررسی‌های خودکار نقش داشته است و مسئولیت محتوا بر عهدهٔ اندیشکده است. بازبینی‌های انجام‌شده تاکنون عبارت‌اند از مرور ریسک، تحلیل حالت‌های شکست، اعتبارسنجی محاسبه‌ها و پنج دروازهٔ خودکار فصل نهم. این مرورها درون‌پروژه‌ای و با کمک دستیار هوش مصنوعی انجام شده و بررسی بیرونی یا داوری همتا نیستند؛ از این رو ممکن است خطاهایی را که هم‌جهت با نویسنده‌اند نشناسند. پیش از تحویل نهایی، تطبیق منابع و نتایج کلیدی با متن اصلی به دو بازبین مستقل انسانی، یک اقتصاددان صنعتی و یک کارشناس تجارت بین‌الملل، سپرده می‌شود و گزارش بازبینی آنها در پرونده نگهداری می‌شود. ویرایش زبانی نهایی نیز به ویراستار فارسی سپرده می‌شود. هیچ خروجی ماشینی بدون تطبیق با منبع و فایل داده وارد متن نمی‌شود: ارجاع‌ها و عددها از دروازه‌های خودکار می‌گذرند و ارجاع بی‌منبع پذیرفته نیست. نام ابزارها و نقش هر یک در همین بند آمده و هر تغییر در فهرست آنها با تاریخ ثبت می‌شود.
+
+## الف-۸. تبدیل تاریخ‌ها {.unnumbered}
+
+همهٔ تاریخ‌های گزارش شمسی است. تاریخ‌های رویدادها از تقویم میلادی به شمسی برگردانده شده‌اند. برای ماه‌هایی که تنها با نام ماه میلادی گزارش شده‌اند، ماه شمسی دارای بیشترین هم‌پوشانی روزها انتخاب شده است (جدول ۲). سال‌های آماری میلادی نیز با سال شمسی دارای بیشترین هم‌پوشانی نشان داده شده‌اند: سال میلادی ۲۰۲۴ برابر ۱۴۰۳، ۲۰۲۵ برابر ۱۴۰۴ و ۲۰۲۶ برابر ۱۴۰۵ ثبت می‌شود. این نگاشت تقریبی است، زیرا سال شمسی از ۱ فروردین آغاز می‌شود و با سال میلادی یکسان نیست؛ برای مقایسهٔ دقیق با پایگاه‌های بین‌المللی باید به سال میلادی منبع مراجعه شود. سال انتشار منابع خارجی در ارجاع‌ها و فهرست منابع، چون بخشی از شناسهٔ کتاب‌شناختی است، همان سال میلادی نشر مانده است. ستون‌هایی که در فایل‌های داده و کد سال میلادی را در نام دارند، مانند رتبهٔ اطلس در سال ۲۰۲۴، با همان نام اصلی مانده‌اند و در متن گزارش با سال شمسی هم‌پوشان نشان داده می‌شوند. مقدارهای شاخص هرفیندال-هیرشمن، مانند ۱۹۵۷ و ۱۹۹۳، مقدار شاخص‌اند و سال نیستند؛ از این رو تبدیل نشده‌اند.
+
+::: {custom-style="TabNum"}
+جدول ۲
+:::
+
+::: {custom-style="TabTitle"}
+جدول تطبیق تاریخ‌های میلادی و شمسی به‌کاررفته در گزارش
+:::
+
+| تاریخ در منبع | معادل شمسی در گزارش | موضوع یا قاعده |
+|-----------------------------|------------------------|--------------------------------|
+| ۱۸ دسامبر ۲۰۲۶ | ۲۷ آذر ۱۴۰۵ | تاریخ به‌روزرسانی داده‌ها |
+| ۲۸ فوریهٔ ۲۰۲۶ | ۹ اسفند ۱۴۰۴ | آغاز جنگ |
+| ۱۹ اوت ۲۰۲۶ | ۲۸ مرداد ۱۴۰۵ | توقف مبادلات امارات با ایران |
+| ژانویه تا مارس | دی، بهمن، اسفند | ماه شمسی با بیشترین هم‌پوشانی |
+| آوریل تا ژوئن | فروردین، اردیبهشت، خرداد | ماه شمسی با بیشترین هم‌پوشانی |
+| ژوئیه تا سپتامبر | تیر، مرداد، شهریور | ماه شمسی با بیشترین هم‌پوشانی |
+| اکتبر تا دسامبر | مهر، آبان، آذر | ماه شمسی با بیشترین هم‌پوشانی |
+| نیمهٔ نخست ۲۰۲۶ | دی ۱۴۰۴ تا خرداد ۱۴۰۵ | شش ماه نخست سال میلادی |
+| هفت ماه نخست ۲۰۲۶ | دی ۱۴۰۴ تا تیر ۱۴۰۵ | هفت ماه نخست سال میلادی |
+| یازده ماه نخست ۲۰۲۶ | دی ۱۴۰۴ تا آبان ۱۴۰۵ | یازده ماه نخست سال میلادی |
+| سال میلادی ۲۰۲۴ و ۲۰۲۵ و ۲۰۲۶ | ۱۴۰۳ و ۱۴۰۴ و ۱۴۰۵ | سال شمسی دارای بیشترین هم‌پوشانی |
+| سال‌های پیش از ۲۰۲۰ | سال میلادی منهای ۶۲۱ | مانند ۱۹۹۰ برابر ۱۳۶۹ |
+
+::: {custom-style="TabNote"}
+یادداشت. ردیف‌های نخست تاریخ‌های دقیق‌اند و ردیف‌های بعد قاعدهٔ تبدیل ماه و دورهٔ آماری را نشان می‌دهند.
+:::
+
 
 
 # پیوست ب: فرم‌ها و ابزارهای کار {.unnumbered}
@@ -274,7 +322,7 @@
 ## ب-۱. واژه‌نامه {.unnumbered}
 
 ::: {custom-style="TabNum"}
-جدول ۲
+جدول ۳
 :::
 
 ::: {custom-style="TabTitle"}
@@ -292,7 +340,7 @@
 | شاخص هرفیندال-هیرشمن | مجموع مربع سهم‌ها برای سنجش تمرکز | ۳ و ۷ |
 | شاخص پیچیدگی محصول | پیچیدگی یک محصول بر پایهٔ ترکیب کشورهایی که آن را صادر می‌کنند | ۳ |
 | چگالی | نزدیکی یک محصول به قابلیت‌های موجود کشور در فضای محصول | ۳ |
-| شاخص مکملی میکلی | سنجهٔ تطابق ساختار صادرات شریک با ساختار واردات ایران | ۵ و ۷ |
+| شاخص مکمل میکلی | سنجهٔ تطابق ساختار صادرات شریک با ساختار واردات ایران | ۵ و ۷ |
 | حداقل مقیاس کارا | نقطهٔ کمینهٔ هزینهٔ متوسط بلندمدت | ۳ |
 | تاپسیس | روش رتبه‌بندی چندمعیاره بر پایهٔ نزدیکی به راه‌حل ایدئال | ۳ و ۷ |
 | سهم مؤثر شریک | سهم ظاهری اصلاح‌شده بر پایهٔ مسیر و مبدأ واقعی کالا | ۳ و ۸ |
@@ -312,7 +360,7 @@
 ## ب-۲. فهرست حداقل داده {.unnumbered}
 
 ::: {custom-style="TabNum"}
-جدول ۳
+جدول ۴
 :::
 
 ::: {custom-style="TabTitle"}
@@ -337,7 +385,7 @@
 ## ب-۳. شناسنامهٔ صنعت {.unnumbered}
 
 ::: {custom-style="TabNum"}
-جدول ۴
+جدول ۵
 :::
 
 ::: {custom-style="TabTitle"}
@@ -369,7 +417,7 @@
 ## ب-۴. شناسنامهٔ کشور {.unnumbered}
 
 ::: {custom-style="TabNum"}
-جدول ۵
+جدول ۶
 :::
 
 ::: {custom-style="TabTitle"}
@@ -380,7 +428,7 @@
 |------------------|---------------------------------|-----------|
 | ساختار اقتصادی | صنایع اصلی و شاخص پیچیدگی اقتصادی |  |
 | تجارت با ایران | سهم و ترکیب کالایی |  |
-| مکملی و رقابت | شاخص میکلی و شاخص فینگر-کرینین |  |
+| مکمل‌بودن و رقابت | شاخص میکلی و شاخص فینگر-کرینین |  |
 | نقش‌های ممکن | شش نقش شریک |  |
 | مسیر پرداخت | قواعد و مسیر |  |
 | قید حقوقی و تحریمی | سطح ریسک ثانویه |  |
@@ -398,7 +446,7 @@
 ## ب-۵. فرم ماتریس صنعت و کشور {.unnumbered}
 
 ::: {custom-style="TabNum"}
-جدول ۶
+جدول ۷
 :::
 
 ::: {custom-style="TabTitle"}
@@ -420,7 +468,7 @@
 ## ب-۶. راهنمای مصاحبهٔ نیمه‌ساختاریافته {.unnumbered}
 
 ::: {custom-style="TabNum"}
-جدول ۷
+جدول ۸
 :::
 
 ::: {custom-style="TabTitle"}
@@ -448,7 +496,7 @@
 ## ب-۷. پیش‌نویس پرسش‌نامهٔ بنگاهی {.unnumbered}
 
 ::: {custom-style="TabNum"}
-جدول ۸
+جدول ۹
 :::
 
 ::: {custom-style="TabTitle"}
@@ -476,7 +524,7 @@
 ## ب-۸. فرم ارزیابی کیفیت و دسترسی داده {.unnumbered}
 
 ::: {custom-style="TabNum"}
-جدول ۹
+جدول ۱۰
 :::
 
 ::: {custom-style="TabTitle"}
@@ -493,7 +541,7 @@
 
 
 ::: {custom-style="TabNum"}
-جدول ۱۰
+جدول ۱۱
 :::
 
 ::: {custom-style="TabTitle"}
@@ -515,7 +563,7 @@
 ## ب-۹. فرم ممیزی شواهد و ثبت استفاده از هوش مصنوعی {.unnumbered}
 
 ::: {custom-style="TabNum"}
-جدول ۱۱
+جدول ۱۲
 :::
 
 ::: {custom-style="TabTitle"}
@@ -539,7 +587,7 @@
 
 
 ::: {custom-style="TabNum"}
-جدول ۱۲
+جدول ۱۳
 :::
 
 ::: {custom-style="TabTitle"}
@@ -566,7 +614,7 @@
 :::
 
 ::: {custom-style="TabNum"}
-جدول ۱۳
+جدول ۱۴
 :::
 
 ::: {custom-style="TabTitle"}
@@ -577,9 +625,9 @@
 |--------------------|----------------------------------------------|
 | تجارت با ایران | سهم چین در واردات ایران بر پایهٔ آمار گمرک ایران حدود ۲۶٫۷ درصد و بر پایهٔ آمار کامترید حدود ۱۲ درصد است (تهران تایمز، ۲۰۲۶ الف؛ مؤسسهٔ مطالعات امنیت ملی، ۲۰۲۶). |
 | مقصد صادرات ایران | چین مقصد ۲۵٫۷ درصد صادرات غیرنفتی ثبت‌شدهٔ ایران در سال ۱۴۰۳ بوده است (تهران تایمز، ۲۰۲۶ الف). |
-| نفت | پیش از جنگ حدود ۹۰ درصد صادرات نفت ایران به چین می‌رفت و پس از محاصرهٔ دریایی به حدود ۰٫۳ میلیون بشکه در روز در تابستان ۲۰۲۶ رسید (مؤسسهٔ مطالعات امنیت ملی، ۲۰۲۶). |
+| نفت | پیش از جنگ حدود ۹۰ درصد صادرات نفت ایران به چین می‌رفت و پس از محاصرهٔ دریایی به حدود ۰٫۳ میلیون بشکه در روز در تابستان ۱۴۰۵ رسید (مؤسسهٔ مطالعات امنیت ملی، ۲۰۲۶). |
 | سبد صادرات چین | ماشین‌آلات و تجهیزات برقی بیش از ۴۸ درصد صادرات کل چین را تشکیل می‌دهند (ترید بای اینرکور، ۲۰۲۶). |
-| قید حقوقی و اهرم | چین از اکتبر ۲۰۲۵ برای کالاهای دارای مواد نادرخاکی با منشأ چینی مجوز می‌خواهد و دامنهٔ مجوزها را در ۲۰۲۶ گسترش داده است (وزارت بازرگانی چین، ۲۰۲۵؛ گلوبال تریدالرت، ۲۰۲۶). |
+| قید حقوقی و اهرم | چین از مهر ۱۴۰۴ برای کالاهای دارای مواد نادرخاکی با منشأ چینی مجوز می‌خواهد و دامنهٔ مجوزها را در ۱۴۰۵ گسترش داده است (وزارت بازرگانی چین، ۲۰۲۵؛ گلوبال تریدالرت، ۲۰۲۶). |
 | انتقال فناوری | مقام‌های چینی در سرمایه‌گذاری خارجی خودرو و باتری از انتقال فناوری پرهیز می‌دهند و خطر مونتاژ صرف وجود دارد (کمیسیون بازنگری آمریکا و چین، ۲۰۲۵). |
 | الگوی بازسازی | چین زیرساخت بزرگ، منابع طبیعی و کشاورزی را ترجیح می‌دهد، دوجانبه و معامله‌محور عمل می‌کند و ممکن است وابستگی بسازد (مریکس، ۲۰۲۵). |
 | مسیر پرداخت و لجستیک | نیازمند داده |
@@ -590,7 +638,7 @@
 
 
 ::: {custom-style="TabNum"}
-جدول ۱۴
+جدول ۱۵
 :::
 
 ::: {custom-style="TabTitle"}
@@ -599,10 +647,10 @@
 
 | بخش | یافته |
 |--------------------|----------------------------------------------|
-| چارچوب تجاری | موافقت‌نامهٔ تجارت آزاد اتحادیهٔ اقتصادی اوراسیا با ایران از ماه مه ۲۰۲۵ اجرا می‌شود و نقشهٔ راه سه‌ساله در سپتامبر ۲۰۲۵ امضا شده است (کمیسیون اقتصادی اوراسیا، ۲۰۲۵). |
+| چارچوب تجاری | موافقت‌نامهٔ تجارت آزاد اتحادیهٔ اقتصادی اوراسیا با ایران از ماه اردیبهشت ۱۴۰۴ اجرا می‌شود و نقشهٔ راه سه‌ساله در شهریور ۱۴۰۴ امضا شده است (کمیسیون اقتصادی اوراسیا، ۲۰۲۵). |
 | هدف‌گذاری | هدف تجارت میان ۱۰ تا ۲۰ میلیارد دلار است و حدود ۴ میلیارد دلار کالا در ۹ ماه نخست سال ۱۴۰۴ تحت موافقت‌نامه مبادله شده است (شانا، ۲۰۲۶). |
 | سبد صادرات | حدود ۶۲٫۵ درصد صادرات روسیه سوخت معدنی است (ترید بای اینرکور، ۲۰۲۶). |
-| کریدور | خط ریلی رشت-آستارا ۱۶۲ کیلومتر است و تکمیل آن برای ۲۰۳۰ هدف‌گذاری شده است؛ تملک زمین هنوز تأیید نشده بود (آراسلی، ۲۰۲۶). |
+| کریدور | خط ریلی رشت-آستارا ۱۶۲ کیلومتر است و تکمیل آن برای ۱۴۰۹ هدف‌گذاری شده است؛ تملک زمین هنوز تأیید نشده بود (آراسلی، ۲۰۲۶). |
 | اصطکاک اجرا | مانع‌های گمرکی و تسویهٔ ناقص به پول ملی از اصطکاک‌های اصلی‌اند (تهران تایمز، ۲۰۲۶ ب). |
 | انتقال فناوری و اهرم | نیازمند داده |
 
@@ -612,7 +660,7 @@
 
 
 ::: {custom-style="TabNum"}
-جدول ۱۵
+جدول ۱۶
 :::
 
 ::: {custom-style="TabTitle"}
@@ -621,8 +669,8 @@
 
 | بخش | یافته |
 |---------------|----------------------------------------------|
-| تجارت با ایران | مجموع دوطرفهٔ کالا در ۲۰۲۵ حدود ۲۴۵ میلیون یورو و سهم ایران در صادرات اسپانیا ۰٫۰۳ درصد بوده است (ال‌پائیس، ۲۰۲۶). |
-| روند | صادرات اسپانیا به ایران در ۲۰۲۵ حدود ۳۶ درصد کاهش یافت و اوج تجارت در ۲۰۱۸ حدود ۲٫۶ میلیارد یورو بود (ال‌پائیس، ۲۰۲۶). |
+| تجارت با ایران | مجموع دوطرفهٔ کالا در ۱۴۰۴ حدود ۲۴۵ میلیون یورو و سهم ایران در صادرات اسپانیا ۰٫۰۳ درصد بوده است (ال‌پائیس، ۲۰۲۶). |
+| روند | صادرات اسپانیا به ایران در ۱۴۰۴ حدود ۳۶ درصد کاهش یافت و اوج تجارت در ۱۳۹۷ حدود ۲٫۶ میلیارد یورو بود (ال‌پائیس، ۲۰۲۶). |
 | سبد صادرات | وسایل نقلیه ۱۷ درصد و ماشین‌آلات ۷٫۲ درصد صادرات اسپانیا را تشکیل می‌دهند (ترید بای اینرکور، ۲۰۲۶). |
 | قید حقوقی | مقررات اتحادیهٔ اروپا واردات نفت، گاز و پتروشیمی ایران را ممنوع کرده و نمونه‌هایی از شرکت‌های اسپانیایی در معرض خطر تحریم ثانویهٔ آمریکا گزارش شده است (ال‌پریودیکو، ۲۰۲۶). |
 | فناوری و پرداخت | نیازمند داده |
@@ -633,7 +681,7 @@
 
 
 ::: {custom-style="TabNum"}
-جدول ۱۶
+جدول ۱۷
 :::
 
 ::: {custom-style="TabTitle"}
@@ -642,11 +690,11 @@
 
 | بخش | یافته |
 |--------------|----------------------------------------------|
-| تجارت با ایران | تجارت دوجانبه در نیمهٔ نخست ۲۰۲۶ حدود ۸۳۲ میلیون دلار بود و ایران نخستین مقصد بازصادرات عمان شد (اقتصاد معاصر، ۲۰۲۶). |
+| تجارت با ایران | تجارت دوجانبه در شش ماه دی ۱۴۰۴ تا خرداد ۱۴۰۵ حدود ۸۳۲ میلیون دلار بود و ایران نخستین مقصد بازصادرات عمان شد (اقتصاد معاصر، ۲۰۲۶). |
 | ترکیب | بازصادرات به ایران ۶۶۶ میلیون دلار و صادرات مستقیم ۱۳ میلیون دلار بود و صادرات ایران به عمان ۵۸ درصد کاهش یافت (اقتصاد معاصر، ۲۰۲۶). |
-| چارچوب | موافقت‌نامهٔ تجارت ترجیحی را عمان تصویب کرده و تفاهم‌نامهٔ کمیتهٔ صنعتی در نوامبر ۲۰۲۵ امضا شده است (تهران تایمز، ۲۰۲۵). |
-| لجستیک | ارزش بخش لجستیک عمان در آوریل ۲۰۲۶ رکورد ۳٫۶ میلیارد دلار را ثبت کرد و توسعهٔ بنادر صحار و دقم ادامه دارد (اِی‌جی‌بی‌آی، ۲۰۲۶). |
-| ریسک | بنادر عمان در جنگ ۲۰۲۶ هدف حمله بودند و نقش میانجی عمان تضعیف شد (سرویس پژوهشی کنگره، ۲۰۲۶). |
+| چارچوب | موافقت‌نامهٔ تجارت ترجیحی را عمان تصویب کرده و تفاهم‌نامهٔ کمیتهٔ صنعتی در آبان ۱۴۰۴ امضا شده است (تهران تایمز، ۲۰۲۵). |
+| لجستیک | ارزش بخش لجستیک عمان در فروردین ۱۴۰۵ رکورد ۳٫۶ میلیارد دلار را ثبت کرد و توسعهٔ بنادر صحار و دقم ادامه دارد (اِی‌جی‌بی‌آی، ۲۰۲۶). |
+| ریسک | بنادر عمان در جنگ اخیر هدف حمله بودند و نقش میانجی عمان تضعیف شد (سرویس پژوهشی کنگره، ۲۰۲۶). |
 | سبد صادرات | حدود ۷۴٫۵ درصد صادرات عمان سوخت معدنی است (ترید بای اینرکور، ۲۰۲۶). |
 
 ::: {custom-style="TabNote"}
@@ -664,7 +712,7 @@
 ## پ-۱. خلأهای داده و راه بستن آن‌ها {.unnumbered}
 
 ::: {custom-style="TabNum"}
-جدول ۱۷
+جدول ۱۸
 :::
 
 ::: {custom-style="TabTitle"}
@@ -676,7 +724,7 @@
 | ۱ | داده ردیفی گمرک ایران در سطح شش یا هشت‌رقمی نظام هماهنگ به تفکیک شریک | ماتریس در سطح فصل نظام هماهنگ است و تحلیل در سطح محصول ممکن نیست | درخواست از گمرک و دستگاه‌های مرتبط |
 | ۲ | جمع جهانی تجارت هر فصل | مزیت نسبی آشکارشده و چگالی فضای محصول محاسبه نمی‌شود | دسترسی به پایگاه بین‌المللی بازسازی‌شدهٔ تجارت^[Base pour l'Analyse du Commerce International (BACI)] یا کامترید^[UN Comtrade] |
 | ۳ | سهم ناقص فصل‌های صادراتی ایران | شاخص فینگر-کرینین فقط حد پایین است | داده کامل صادرات ایران |
-| ۴ | تقاضای واردات چین، روسیه، اسپانیا و عمان | مکملی از سمت صادرات ایران کامل نیست | داده واردات شرکا |
+| ۴ | تقاضای واردات چین، روسیه، اسپانیا و عمان | مکمل‌بودن از سمت صادرات ایران کامل نیست | داده واردات شرکا |
 | ۵ | مبدأ واقعی کالای عبوری از امارات | سهم مؤثر چین بین ۲۶٫۷ و ۴۱٫۹ درصد می‌ماند | اظهارنامه‌های ردیفی و داده مبدأ |
 | ۶ | تفاوت کل واردات در منابع (۲۲٫۶ تا ۷۲٫۴ میلیارد دلار) | سهم چین بین ۱۲ و حدود ۴۰ درصد می‌ماند | تطبیق سال شمسی و میلادی، تطبیق قیمت درب کشتی و قیمت با بیمه و کرایه^[Free on Board (FOB) و Cost, Insurance and Freight (CIF)] و ثبت نفت |
 | ۷ | عایدی نفت در تجارت با چین | ارزش واقعی تجارت چین کم یا زیاد برآورد می‌شود | منابع رسمی نفتی و ردیابی کشتی |
@@ -690,7 +738,7 @@
 | ۱۵ | وابستگی مرتبهٔ دوم به مواد واسطه‌ای از کشور ثالث | شاخص تمرکز فقط وابستگی مستقیم را می‌بیند | جدول داده-ستانده و فهرست مواد واسطه‌ای هر صنعت |
 | ۱۶ | ارزش‌گذاری کمبود | ضریب سربه‌سر فقط برای معیار دنباله تعریف می‌شود | داده هزینهٔ توقف تولید و قراردادهای تأمین |
 | ۱۷ | ظرفیت اسمی و واقعی صنایع | تفکیک بازیابی ظرفیت موجود از نیاز به سرمایه‌گذاری ممکن نیست | وزارت صنعت و مرکز آمار |
-| ۱۸ | تازگی تا ۱۸ دسامبر ۲۰۲۶ | وضعیت جنگ و تحریم ممکن است تغییر کرده باشد | مرور خبری و به‌روزرسانی پیش از استفاده |
+| ۱۸ | تازگی تا ۲۷ آذر ۱۴۰۵ | وضعیت جنگ و تحریم ممکن است تغییر کرده باشد | مرور خبری و به‌روزرسانی پیش از استفاده |
 
 ::: {custom-style="TabNote"}
 اولویت درخواست با ردیف‌های ۱، ۲، ۵ و ۹ است، زیرا بیشترین اثر را بر نتایج دارند.
@@ -700,7 +748,7 @@
 ## پ-۲. روبریک امتیازدهی صنایع {.unnumbered}
 
 ::: {custom-style="TabNum"}
-جدول ۱۸
+جدول ۱۹
 :::
 
 ::: {custom-style="TabTitle"}

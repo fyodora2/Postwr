@@ -30,7 +30,7 @@ def f01_logic():
 
 def f02_states():
     fig, ax = canvas(W, 3.5, (0, 100), (0, 100))
-    ax.text(50, 96, "وضعیت امروز: جنگ تمام نشده و مذاکرهٔ جدی در جریان نیست (دسامبر ۲۰۲۶)", ha="center", fontsize=11, fontweight="bold", color=NAVY)
+    ax.text(50, 96, "وضعیت امروز: جنگ تمام نشده و مذاکرهٔ جدی در جریان نیست (آذر ۱۴۰۵)", ha="center", fontsize=11, fontweight="bold", color=NAVY)
     cols = [(68, "وضعیت الف", "آتش‌بس پایدار", "بازسازی با ظرفیت‌های موجود؛\nشرکا رقابت می‌کنند", GREEN),
             (35, "وضعیت ب", "چانه‌زنی اجباری طولانی", "فشار مداوم، تأمین مقطعی؛\nتنوع شرکا و ذخیره مهم می‌شود", AMBER),
             (2, "وضعیت پ", "تشدید تنش", "قطع مسیرها و تحریم ثانویه؛\nتاب‌آوری داخلی اولویت می‌یابد", RED)]
@@ -47,25 +47,50 @@ def f02_states():
 
 
 def f03_theory():
-    fig, ax = canvas(W, 4.2, (0, 100), (0, 100))
-    ax.text(88, 96, "جریان نظری", ha="center", fontsize=11, fontweight="bold", color=NAVY)
-    ax.text(52, 96, "آنچه می‌آموزد", ha="center", fontsize=11, fontweight="bold", color=NAVY)
-    ax.text(13, 96, "جایگاه در مدل", ha="center", fontsize=11, fontweight="bold", color=NAVY)
-    rows = [("تحول ساختاری و بازسازی", "اولویت‌های کوتاه‌مدت و بلندمدت", "انتخاب صنعت"),
-            ("سیاست صنعتی", "انضباط، آزمون و خروج از حمایت", "طراحی ابزار"),
-            ("پیچیدگی اقتصادی", "نزدیکی محصولات و ظرفیت‌های موجود", "نقشهٔ فرصت"),
-            ("زنجیرهٔ ارزش و تاب‌آوری", "گلوگاه، جایگزین‌پذیری، ذخیره", "ریسک تأمین"),
-            ("ژئواکونومی", "وابستگی به‌مثابهٔ اهرم", "سبد شرکا"),
-            ("مقیاس و تنظیم بازار", "اقتصاد مقیاس، قیمت و ورود دولت", "معیار ورود")]
-    n = len(rows); h = 11.5; gap = 2.3
-    for i, (a, b, c) in enumerate(rows):
-        y = 82 - i * (h + gap)
-        box(ax, 70, y, 28, h, a, fc=NAVY, ec=NAVY, tc="white", bold=True, size=10.5)
-        box(ax, 30, y, 36, h, b, fc="white", ec=STEEL, size=10.5)
-        box(ax, 2, y, 24, h, c, fc=PALE, ec=NAVY, size=10.5)
-        arrow(ax, 69.7, y + h / 2, 66.3, y + h / 2, color=STEEL, ms=9)
-        arrow(ax, 29.7, y + h / 2, 26.3, y + h / 2, color=STEEL, ms=9)
+    fig, ax = canvas(W, 6.3, (0, 100), (0, 100))
+    ax.text(88, 98, "جریان", ha="center", fontsize=11, fontweight="bold", color=NAVY)
+    ax.text(52, 98, "آنچه می‌آموزد", ha="center", fontsize=11, fontweight="bold", color=NAVY)
+    ax.text(13, 98, "جایگاه در مدل", ha="center", fontsize=11, fontweight="bold", color=NAVY)
+    rows = [("۱. سیاست صنعتی و تحول ساختاری", "انتخاب صنعت و انضباط حمایت", "گام صنعت", NAVY),
+            ("۲. پیچیدگی اقتصادی", "نزدیکی محصول به ظرفیت موجود", "نقشهٔ فرصت", NAVY),
+            ("۳. زنجیرهٔ ارزش و تاب‌آوری", "گلوگاه، جایگزین‌پذیری، ذخیره", "ریسک تأمین", NAVY),
+            ("۴. ژئواکونومی", "وابستگی به‌مثابهٔ اهرم", "گام شریک", NAVY),
+            ("۵. مقیاس و مطالعهٔ تطبیقی", "اقتصاد مقیاس و تجربهٔ بازسازی", "بُعد مقیاس", NAVY),
+            ("۶. بازیابی پس از درگیری", "مسیر بازیابی و ریسک بازگشت", "گام شوک", NAVY),
+            ("۷. یادگیری و حکمرانی تجربه‌گرا", "بازنگری مستمر، آزمایشگاه سیاستی", "گام آزمون", STEEL),
+            ("۸. رانت و حمایت مشروط", "رانت خلق‌کننده یا توزیعی", "قاعدهٔ خروج", STEEL),
+            ("۹. تنظیم بازار و قیمت", "کنترل قیمت، یارانه، ورود دولت", "معیار ورود", STEEL),
+            ("۱۰. روش و داده", "چندمعیاره، آمیخته، داده‌های یافتنی", "فصل ۳ و ۸", GREY)]
+    h = 7.6; gap = 1.6
+    for i, (a_, b_, c_, col) in enumerate(rows):
+        y = 88 - i * (h + gap)
+        box(ax, 62, y, 36, h, a_, fc=col, ec=col, tc="white", bold=True, size=10)
+        box(ax, 28, y, 32, h, b_, fc="white", ec=STEEL, size=10)
+        box(ax, 2, y, 24, h, c_, fc=PALE, ec=NAVY, size=10)
+        arrow(ax, 61.8, y + h / 2, 60.2, y + h / 2, color=STEEL, ms=7)
+        arrow(ax, 27.8, y + h / 2, 26.2, y + h / 2, color=STEEL, ms=7)
     save(fig, "f03_theory")
+
+
+def f16_scope():
+    fig, ax = canvas(W, 4.4, (0, 100), (0, 100))
+    cols = [(68, "فاز نخست: این گزارش", NAVY,
+             ["طراحی الگو و چارچوب ادبیات", "شاخص‌ها و روبریک امتیازدهی", "کاربرد توضیحی روی داده", "فهرست داده و نقشهٔ گردآوری"]),
+            (35, "فاز دوم: ده ماه", STEEL,
+             ["ردیف‌های ۳ تا ۱۰ پروپوزال", "مشاهده‌گاه و مطالعهٔ میدانی", "تحلیل ۶ تا ۸ صنعت و قیمت‌ها", "بستهٔ مقرراتی و گزارش جامع"]),
+            (2, "مأموریت‌های مستمر", GREY,
+             ["آزمایشگاه سیاستی", "گزارش سیاستی دوره‌ای", "رویداد", "گفتمان‌سازی"])]
+    for x, head, col, items in cols:
+        ax.add_patch(Rectangle((x, 8), 30, 84, fc="white", ec=col, lw=1.4))
+        ax.add_patch(Rectangle((x, 78), 30, 14, fc=col, ec=col))
+        ax.text(x + 15, 85, head, ha="center", va="center", color="white", fontsize=11, fontweight="bold")
+        for k, it in enumerate(items):
+            yy = 66 - k * 17
+            ax.add_patch(Rectangle((x + 1.5, yy - 6), 27, 13, fc=PALE, ec=LGREY, lw=0.8))
+            ax.text(x + 15, yy + 0.5, it, ha="center", va="center", fontsize=9.5, linespacing=1.2)
+    arrow(ax, 67.8, 50, 65.2, 50, color=NAVY, lw=1.6, ms=10)
+    arrow(ax, 34.8, 50, 32.2, 50, color=NAVY, lw=1.6, ms=10)
+    save(fig, "f16_scope")
 
 
 def f04_model():
@@ -272,5 +297,5 @@ def f13_risk():
 
 if __name__ == "__main__":
     for fn in (f01_logic, f02_states, f03_theory, f04_model, f05_funnel, f06_shocks, f07_partners, f08_regulation, f09_evidence, f10_field,
-               f11_governance, f12_gantt, f13_risk):
+               f11_governance, f12_gantt, f13_risk, f16_scope):
         fn()

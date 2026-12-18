@@ -30,7 +30,7 @@ def d01_basket():
 def d02_origins():
     df = pd.read_csv(D / "iran_partner_flows.csv")
     fig, axes = plt.subplots(1, 2, figsize=(W, 3.1), sharey=False)
-    for ax, (series, title) in zip(axes, [("imports_IRICA_SY1403", "واردات، گمرک ایران ۱۴۰۳"), ("imports_BACI_2024", "واردات، پایگاه بین‌المللی ۲۰۲۴")]):
+    for ax, (series, title) in zip(axes, [("imports_IRICA_SY1403", "واردات، گمرک ایران ۱۴۰۳"), ("imports_BACI_2024", "واردات، پایگاه بین‌المللی ۱۴۰۳")]):
         s = df[df.series == series]
         tot = float(s[s.partner == "ALL"].value_usd_bn.iloc[0])
         s = s[s.partner != "ALL"].sort_values("value_usd_bn", ascending=False).head(5)
@@ -96,7 +96,7 @@ def d05_complementarity():
     for i in range(4):
         ax.text(x[i] - w / 2, a[i] + 1.2, fa(a[i], 1), ha="center", fontsize=9.8); ax.text(x[i] + w / 2, b[i] + 1.2, fa(b[i], 1), ha="center", fontsize=9.8)
     ax.set_xticks(x); ax.set_xticklabels([FA_NAME[k] for k in order], fontsize=11); ax.set_ylim(0, 82)
-    ax.yaxis.set_major_formatter(plt.FuncFormatter(fa_fmt(0))); ax.set_ylabel("شاخص مکملی میکلی (صفر تا صد)", fontsize=10.5)
+    ax.yaxis.set_major_formatter(plt.FuncFormatter(fa_fmt(0))); ax.set_ylabel("شاخص مکمل میکلی (صفر تا صد)", fontsize=10.5)
     ax.legend(frameon=False, fontsize=9.5, loc="upper left")
     ax.invert_xaxis(); ax.yaxis.tick_right(); ax.yaxis.set_label_position("right"); ax.spines["right"].set_visible(True); ax.spines["left"].set_visible(False)
     save(fig, "d05_complementarity")

@@ -5,6 +5,8 @@ Checks, on the report sources (report/src/*.md):
   P3  filler / self-referential / certainty phrases (writing-level 'hajv')
   P4  Latin letters in running text (allowed only in footnotes ^[...], citations, URLs,
       directives and the glossary table @@TAB acronyms)
+  P5  round-3 wording: Gregorian month names (dates are Shamsi; only the @@TAB datemap table may name them),
+      the non-word «مکملی» (use «مکمل» / «مکمل‌بودن») and defensive hedging phrases
 Advisory (not a gate): --pos lists sentences whose last token is not a verb, using hazm's tagger
 when it can be imported (needs the stubs for flashtext/libwapiti and a downloaded model).
 The functions take text so that test_gates.py can plant faults.
@@ -36,6 +38,11 @@ FILLER = [
     "در عصر حاضر", "در دنیای امروز", "امروزه", "بسیار مهم", "نقش بسزایی", "نقش مهمی", "به‌خوبی",
 ]
 LATIN = re.compile(r"[A-Za-z]{2,}")
+_B = r"(?<![\u0600-\u06FF‌])"
+_E = r"(?![\u0600-\u06FF‌])"
+GREG = re.compile(_B + r"(?:ژانویه|ژانویهٔ|فوریه|فوریهٔ|مارس|آوریل|مه|ژوئن|ژوئیه|ژوئیهٔ|اوت|آگوست|سپتامبر|اکتبر|نوامبر|دسامبر)" + _E)
+MAKMALI = re.compile(_B + r"مکملی" + _E)
+HEDGE = ["حدود اعتبار", "اعتبار کمتر", "فروتنی پژوهشی", "محدودیت‌های گزارش", "این گزارش ادعا نمی‌کند", "باید با احتیاط تفسیر شود"]
 
 
 def clean(text, keep_glossary=False):
@@ -71,10 +78,19 @@ def p4_latin(text):
     return [f"Latin text outside footnote/glossary: '{m.group(0)}'" for m in LATIN.finditer(clean(text))]
 
 
+def p5_wording(text):
+    t = re.sub(r"@@TAB datemap\b.*?(?=\n\n|\Z)", "", text, flags=re.S)  # the conversion table names Gregorian months by design
+    t = clean(t)
+    out = [f"Gregorian month name: '{m.group(0)}'" for m in GREG.finditer(t)]
+    out += [f"non-word: '{m.group(0)}' (use مکمل / مکمل‌بودن)" for m in MAKMALI.finditer(t)]
+    out += [f"hedging phrase: '{p}'" for p in HEDGE if p in t]
+    return out
+
+
 def run(src):
-    res = {"P1 first person": [], "P2 second person": [], "P3 filler": [], "P4 Latin": []}
+    res = {"P1 first person": [], "P2 second person": [], "P3 filler": [], "P4 Latin": [], "P5 wording": []}
     for name, t in src.items():
-        for key, fn in (("P1 first person", p1_person), ("P2 second person", p2_second), ("P3 filler", p3_filler), ("P4 Latin", p4_latin)):
+        for key, fn in (("P1 first person", p1_person), ("P2 second person", p2_second), ("P3 filler", p3_filler), ("P4 Latin", p4_latin), ("P5 wording", p5_wording)):
             res[key] += [f"{name}: {e}" for e in fn(t)]
     return res
 
