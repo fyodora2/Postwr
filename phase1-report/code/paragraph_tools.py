@@ -39,9 +39,11 @@ def merge(path):
     open(path, "w", encoding="utf8").write("\n\n".join(out))
 
 if __name__ == "__main__":
-    cmd, files = sys.argv[1], sys.argv[2:]
+    cmd, files = sys.argv[1], [a for a in sys.argv[2:] if a != "-v"]
     for f in files:
         if cmd == "merge":
             merge(f)
         bad = lint(f)
-        print(f, "violations:", len(bad), bad[:12])
+        print(f, "violations:", len(bad), bad[:12] if "-v" not in sys.argv else "")
+        if "-v" in sys.argv:
+            for n,p in bad: print("  ",n,"|",p[:28])
